@@ -17,7 +17,7 @@ Overall: **57%** (+7% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
-| 0 | Core: server, network, tools | `███████░░░` 70% |
+| 0 | Core: server, network, tools | `███████░░░` 71% |
 | 1 | Stripping story and single-player from the game | `████████░░` 77% |
 | 2 | Player sync | `████░░░░░░` 40% |
 | 3 | Tools for server creators | `██████░░░░` 64% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Smoother visuals in all conditions
 - Game profile data integrity
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed
 - Joining a server without single-player weapons
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Story off: missions, cutscenes, messages
 - Match start without unnecessary delays
 - No ambient population: people, traffic, planes, boats
-- Server Port by Slot Number
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
