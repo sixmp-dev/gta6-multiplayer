@@ -20,7 +20,7 @@ Overall: **57%** (+7% today).
 | 0 | Core: server, network, tools | `███████░░░` 72% |
 | 1 | Stripping story and single-player from the game | `████████░░` 77% |
 | 2 | Player sync | `████░░░░░░` 41% |
-| 3 | Tools for server creators | `██████░░░░` 64% |
+| 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `█████░░░░░` 49% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
 | 6 | Launcher and website | `█████░░░░░` 54% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Client stability on crashes
 - Story off: missions, cutscenes, messages
 - Game server reports to master-list
 - Master-list: backend tracks active servers
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed
 - Joining a server without single-player weapons
 - Vehicle location events and getOccupants in gamemode
-- Weapon and item wheel: only what's needed
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

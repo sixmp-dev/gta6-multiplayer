@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-12
 
+- Client stability on crashes — *Core: server, network, tools*
 - Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Game server reports to master-list — *Launcher and website*
 - Master-list: backend tracks active servers — *Launcher and website*
