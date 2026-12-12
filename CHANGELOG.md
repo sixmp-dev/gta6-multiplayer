@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-12
 
+- Server-placed objects and map blips — *Tools for server creators*
 - Client stability on crashes — *Core: server, network, tools*
 - Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Game server reports to master-list — *Launcher and website*
@@ -15,7 +16,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
 - Vehicle location events and getOccupants in gamemode — *Tools for server creators*
 - Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
-- Server-placed objects and map blips — *Tools for server creators*
 - Match start without unnecessary delays — *Core: server, network, tools*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Server Port by Slot Number — *Core: server, network, tools*
