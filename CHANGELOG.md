@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-12
 
+- Game profile data integrity — *Stripping story and single-player from the game*
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed — *Stripping story and single-player from the game*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
 - Vehicle location events and getOccupants in gamemode — *Tools for server creators*

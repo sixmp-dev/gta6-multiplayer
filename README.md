@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game profile data integrity
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed
 - Joining a server without single-player weapons
 - Vehicle location events and getOccupants in gamemode
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Match start without unnecessary delays
 - No ambient population: people, traffic, planes, boats
 - Server Port by Slot Number
-- Server environment stability
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
