@@ -1,6 +1,6 @@
 # Changelog
 
-Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://sixmp.dev/changes
+Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
 ## 2026-12-12
 

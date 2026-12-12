@@ -4,12 +4,12 @@
 dedicated servers, your own game modes. This repository is the public home for patch notes, the roadmap
 and the devlog. Source code is not published here.
 
-- Website: https://sixmp.dev
-- Devlog: https://sixmp.dev/devlog
-- Changes feed: https://sixmp.dev/changes
+- Website: https://six.mp
+- Devlog: https://six.mp/devlog
+- Changes feed: https://six.mp/changes
 - Community (Fluxer): https://fluxer.gg/rFVxEttu
 - Telegram (RU): https://t.me/sixmpofficial
-- RSS: https://sixmp.dev/feeds/en/all.xml · JSON API: https://sixmp.dev/api/v1
+- RSS: https://six.mp/feeds/en/all.xml · JSON API: https://six.mp/api/v1
 
 ## Progress
 
@@ -55,4 +55,4 @@ Full list: [CHANGELOG.md](CHANGELOG.md)
 six.mp is a fan project. It is not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two
 Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive Software, Inc.
 
-*This repository is updated automatically from https://sixmp.dev.*
+*This repository is updated automatically from https://six.mp.*

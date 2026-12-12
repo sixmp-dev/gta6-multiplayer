@@ -33,4 +33,4 @@
 Всё это мы используем в мультиплеере six.mp.
 
 ---
-Оригинал: [https://sixmp.dev/devlog/game-stats](https://sixmp.dev/devlog/game-stats?lang=ru)
+Оригинал: [https://six.mp/devlog/game-stats](https://six.mp/devlog/game-stats?lang=ru)
