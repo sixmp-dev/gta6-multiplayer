@@ -1,0 +1,64 @@
+# Changelog
+
+Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://sixmp.dev/changes
+
+## 2026-12-12
+
+- Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed — *Stripping story and single-player from the game*
+- Joining a server without single-player weapons — *Stripping story and single-player from the game*
+- Vehicle location events and getOccupants in gamemode — *Tools for server creators*
+- Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
+- Server-placed objects and map blips — *Tools for server creators*
+- Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
+- Match start without unnecessary delays — *Core: server, network, tools*
+- No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
+- Server Port by Slot Number — *Core: server, network, tools*
+- Server environment stability — *Tools for server creators*
+- Game mode lifecycle: launch, stop, join — *Tools for server creators*
+- Respawn mechanics stability — *Stripping story and single-player from the game*
+- Reconnect button after kick or refusal — *Launcher and website*
+- Server stability under high load — *Core: server, network, tools*
+- Player sees reason for rejection, ban, or kick — *Launcher and website*
+- Server performance under load — *Core: server, network, tools*
+- Looks and clothing — *Player sync*
+
+## 2026-12-11
+
+- Death, respawn and saves controlled by the server — *Stripping story and single-player from the game*
+- Map, hints and pause menu without single-player — *Stripping story and single-player from the game*
+- Network interaction reliability — *Tools for server creators*
+- How many players are visible nearby: 32 → 64 → 128 — *Player sync*
+- Game Access via Launcher Ticket — *Launcher and website*
+- Own hero no longer says single-player lines; pain sounds stay — *Stripping story and single-player from the game*
+- No animals, birds or fish — *Stripping story and single-player from the game*
+- Game server reports to master-list — *Launcher and website*
+- Master-list: backend tracks active servers — *Launcher and website*
+- Custom player clothing and physique — *Tools for server creators*
+- Server online status and available slots visible externally — *Launcher and website*
+- Entity properties for gamemodes: attach, visibility, invulnerability, freeze — *Tools for server creators*
+- White flash on entry: prevent white frame at end of initial world load — *Stripping story and single-player from the game*
+- Builds don't bloat disk storage — *Core: server, network, tools*
+- Game progress protection — *Stripping story and single-player from the game*
+- Gamemode commands work in dense crowds — *Core: server, network, tools*
+- Smoother game server performance — *Tools for server creators*
+- Player HUD in place: crosshair, weapon wheel, ammo, minimap — *Stripping story and single-player from the game*
+- Server stability during mass player exits — *Core: server, network, tools*
+- Server stability under high load — *Core: server, network, tools*
+- Smoother game launch experience — *Stripping story and single-player from the game*
+- Multiplayer mode stability — *Core: server, network, tools*
+- Interface windows over the game — *Interface and communication*
+
+## 2026-12-10
+
+- Smoother gameplay with server scripts — *Tools for server creators*
+- Script key bindings and control blocking — *Interface and communication*
+- Players, vehicles and objects in server scripts — *Tools for server creators*
+- Single-player mechanics off: abilities, slow motion — *Stripping story and single-player from the game*
+- Game world synchronization — *Player sync*
+- Game functions for server scripts — *Tools for server creators*
+- Game phone and its apps removed — *Stripping story and single-player from the game*
+- Network connection reliability — *Core: server, network, tools*
+- Server load: mass shooting — *Core: server, network, tools*
+- Review: what to remove from single-player and what to keep — *Stripping story and single-player from the game*
+- Server stress test: 3,000 bots instead of players for half an hour — *Core: server, network, tools*
+- Server load: damage in a big crowd — *Core: server, network, tools*
