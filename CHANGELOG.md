@@ -4,6 +4,9 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-12
 
+- Game server reports to master-list — *Launcher and website*
+- Master-list: backend tracks active servers — *Launcher and website*
+- Builds don't bloat disk storage — *Core: server, network, tools*
 - Smoother visuals in all conditions — *Core: server, network, tools*
 - Game profile data integrity — *Stripping story and single-player from the game*
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed — *Stripping story and single-player from the game*
@@ -33,13 +36,10 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Game Access via Launcher Ticket — *Launcher and website*
 - Own hero no longer says single-player lines; pain sounds stay — *Stripping story and single-player from the game*
 - No animals, birds or fish — *Stripping story and single-player from the game*
-- Game server reports to master-list — *Launcher and website*
-- Master-list: backend tracks active servers — *Launcher and website*
 - Custom player clothing and physique — *Tools for server creators*
 - Server online status and available slots visible externally — *Launcher and website*
 - Entity properties for gamemodes: attach, visibility, invulnerability, freeze — *Tools for server creators*
 - White flash on entry: prevent white frame at end of initial world load — *Stripping story and single-player from the game*
-- Builds don't bloat disk storage — *Core: server, network, tools*
 - Game progress protection — *Stripping story and single-player from the game*
 - Gamemode commands work in dense crowds — *Core: server, network, tools*
 - Smoother game server performance — *Tools for server creators*

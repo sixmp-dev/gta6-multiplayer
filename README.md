@@ -17,13 +17,13 @@ Overall: **57%** (+7% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
-| 0 | Core: server, network, tools | `███████░░░` 71% |
+| 0 | Core: server, network, tools | `███████░░░` 70% |
 | 1 | Stripping story and single-player from the game | `████████░░` 77% |
 | 2 | Player sync | `████░░░░░░` 40% |
 | 3 | Tools for server creators | `██████░░░░` 64% |
 | 4 | Interface and communication | `█████░░░░░` 47% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
-| 6 | Launcher and website | `██████░░░░` 55% |
+| 6 | Launcher and website | `█████░░░░░` 54% |
 
 ## Latest news
 
@@ -37,6 +37,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game server reports to master-list
+- Master-list: backend tracks active servers
+- Builds don't bloat disk storage
 - Smoother visuals in all conditions
 - Game profile data integrity
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed
@@ -44,9 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Vehicle location events and getOccupants in gamemode
 - Weapon and item wheel: only what's needed
 - Server-placed objects and map blips
-- Story off: missions, cutscenes, messages
-- Match start without unnecessary delays
-- No ambient population: people, traffic, planes, boats
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
