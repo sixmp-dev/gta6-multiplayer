@@ -13,17 +13,17 @@ and the devlog. Source code is not published here.
 
 ## Progress
 
-Overall: **56%** (+6% today).
+Overall: **57%** (+7% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
-| 0 | Core: server, network, tools | `███████░░░` 69% |
+| 0 | Core: server, network, tools | `███████░░░` 70% |
 | 1 | Stripping story and single-player from the game | `████████░░` 77% |
-| 2 | Player sync | `████░░░░░░` 39% |
+| 2 | Player sync | `████░░░░░░` 40% |
 | 3 | Tools for server creators | `██████░░░░` 64% |
 | 4 | Interface and communication | `█████░░░░░` 47% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
-| 6 | Launcher and website | `█████░░░░░` 53% |
+| 6 | Launcher and website | `██████░░░░` 55% |
 
 ## Latest news
 
