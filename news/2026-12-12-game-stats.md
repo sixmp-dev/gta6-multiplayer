@@ -33,4 +33,4 @@ The last few items are things that exist in the client code. We have not yet che
 All of this goes into six.mp multiplayer.
 
 ---
-Originally published on [https://six.mp/devlog/game-stats](https://six.mp/devlog/game-stats?lang=en)
+Originally published on [https://six.mp/devlog/game-stats](https://six.mp/devlog/game-stats)
