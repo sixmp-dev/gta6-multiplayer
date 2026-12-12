@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-12
 
+- Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Game server reports to master-list — *Launcher and website*
 - Master-list: backend tracks active servers — *Launcher and website*
 - Builds don't bloat disk storage — *Core: server, network, tools*
@@ -14,7 +15,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Vehicle location events and getOccupants in gamemode — *Tools for server creators*
 - Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - Server-placed objects and map blips — *Tools for server creators*
-- Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Match start without unnecessary delays — *Core: server, network, tools*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Server Port by Slot Number — *Core: server, network, tools*

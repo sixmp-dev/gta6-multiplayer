@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Story off: missions, cutscenes, messages
 - Game server reports to master-list
 - Master-list: backend tracks active servers
 - Builds don't bloat disk storage
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Joining a server without single-player weapons
 - Vehicle location events and getOccupants in gamemode
 - Weapon and item wheel: only what's needed
-- Server-placed objects and map blips
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
