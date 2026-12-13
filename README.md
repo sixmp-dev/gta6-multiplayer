@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game stability in crowded scenes
 - Network transport stability
 - Server-wide chat
 - Long-range shooting: player sees and engages targets beyond 300m through scope
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Shops, gas stations and world interactions removed
 - Server-placed objects and map blips
 - Client stability on crashes
-- Story off: missions, cutscenes, messages
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
