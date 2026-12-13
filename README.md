@@ -13,7 +13,7 @@ and the devlog. Source code is not published here.
 
 ## Progress
 
-Overall: **58%** (+1% today).
+Overall: **59%** (+2% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
@@ -21,7 +21,7 @@ Overall: **58%** (+1% today).
 | 1 | Stripping story and single-player from the game | `████████░░` 78% |
 | 2 | Player sync | `████░░░░░░` 42% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
-| 4 | Interface and communication | `█████░░░░░` 51% |
+| 4 | Interface and communication | `██████░░░░` 57% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
 | 6 | Launcher and website | `█████░░░░░` 54% |
 
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Hit display improvements
 - Connection stability on game entry
 - Shops, gas stations and world interactions removed
 - Server-placed objects and map blips
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Master-list: backend tracks active servers
 - Builds don't bloat disk storage
 - Smoother visuals in all conditions
-- Game profile data integrity
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
