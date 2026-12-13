@@ -13,7 +13,7 @@ and the devlog. Source code is not published here.
 
 ## Progress
 
-Overall: **58%** (+1% today).
+Overall: **59%** (+2% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Doors and interiors
 - Hit display improvements
 - Connection stability on game entry
 - Shops, gas stations and world interactions removed
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game server reports to master-list
 - Master-list: backend tracks active servers
 - Builds don't bloat disk storage
-- Smoother visuals in all conditions
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
