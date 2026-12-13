@@ -19,7 +19,7 @@ Overall: **59%** (+2% today).
 |---|-------|----------|
 | 0 | Core: server, network, tools | `███████░░░` 73% |
 | 1 | Stripping story and single-player from the game | `████████░░` 78% |
-| 2 | Player sync | `████░░░░░░` 42% |
+| 2 | Player sync | `████░░░░░░` 43% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 56% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Long-range shooting: player sees and engages targets beyond 300m through scope
 - Doors and interiors
 - Hit display improvements
 - Connection stability on game entry
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Story off: missions, cutscenes, messages
 - Game server reports to master-list
 - Master-list: backend tracks active servers
-- Builds don't bloat disk storage
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
