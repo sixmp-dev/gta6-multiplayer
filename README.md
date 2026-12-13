@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Shops, gas stations and world interactions removed
 - Server-placed objects and map blips
 - Client stability on crashes
 - Story off: missions, cutscenes, messages
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Smoother visuals in all conditions
 - Game profile data integrity
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed
-- Joining a server without single-player weapons
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

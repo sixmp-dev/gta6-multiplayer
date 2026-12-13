@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-13
+
+- Shops, gas stations and world interactions removed — *Stripping story and single-player from the game*
+
 ## 2026-12-12
 
 - Server-placed objects and map blips — *Tools for server creators*
