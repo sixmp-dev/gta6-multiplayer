@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-13
 
+- Connection stability on game entry — *Core: server, network, tools*
 - Shops, gas stations and world interactions removed — *Stripping story and single-player from the game*
 
 ## 2026-12-12

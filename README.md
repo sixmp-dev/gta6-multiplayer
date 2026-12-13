@@ -17,7 +17,7 @@ Overall: **58%** (+1% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
-| 0 | Core: server, network, tools | `███████░░░` 72% |
+| 0 | Core: server, network, tools | `███████░░░` 73% |
 | 1 | Stripping story and single-player from the game | `████████░░` 78% |
 | 2 | Player sync | `████░░░░░░` 41% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Connection stability on game entry
 - Shops, gas stations and world interactions removed
 - Server-placed objects and map blips
 - Client stability on crashes
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Builds don't bloat disk storage
 - Smoother visuals in all conditions
 - Game profile data integrity
-- Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
