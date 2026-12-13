@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Server-wide chat
 - Long-range shooting: player sees and engages targets beyond 300m through scope
 - Doors and interiors
 - Hit display improvements
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Client stability on crashes
 - Story off: missions, cutscenes, messages
 - Game server reports to master-list
-- Master-list: backend tracks active servers
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
