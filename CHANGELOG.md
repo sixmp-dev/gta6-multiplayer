@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-13
 
+- Network transport stability — *Core: server, network, tools*
 - Server-wide chat — *Interface and communication*
 - Long-range shooting: player sees and engages targets beyond 300m through scope — *Player sync*
 - Doors and interiors — *Player sync*
