@@ -19,7 +19,7 @@ Overall: **59%** (+0% today).
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 78% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
-| 2 | Player sync | `████░░░░░░` 44% |
+| 2 | Player sync | `████░░░░░░` 45% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Player jump synchronization
 - Improved game character behaviour
 - Movement direction and pace accuracy
 - Custom player clothing and physique
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Markers, world text, checkpoints
 - Server infrastructure foundation
 - Cover and obstacle navigation
-- Weapon and upper body synchronization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-14
 
+- Player jump synchronization — *Player sync*
 - Improved game character behaviour — *Player sync*
 - Movement direction and pace accuracy — *Player sync*
 - Custom player clothing and physique — *Tools for server creators*
