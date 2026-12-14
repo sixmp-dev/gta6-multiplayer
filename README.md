@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Player appearance and marker customization
 - Player jump synchronization
 - Improved game character behaviour
 - Movement direction and pace accuracy
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Seamless game entry without button press
 - Markers, world text, checkpoints
 - Server infrastructure foundation
-- Cover and obstacle navigation
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
