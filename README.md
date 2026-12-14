@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Server infrastructure foundation
 - Cover and obstacle navigation
 - Weapon and upper body synchronization
 - Melee combat, gestures, and water
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Network transport stability
 - Server-wide chat
 - Long-range shooting: player sees and engages targets beyond 300m through scope
-- Doors and interiors
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

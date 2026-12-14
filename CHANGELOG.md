@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-14
 
+- Server infrastructure foundation — *Core: server, network, tools*
 - Cover and obstacle navigation — *Player sync*
 - Weapon and upper body synchronization — *Player sync*
 - Melee combat, gestures, and water — *Player sync*
