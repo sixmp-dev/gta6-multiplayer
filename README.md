@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Markers, world text, checkpoints
 - Server infrastructure foundation
 - Cover and obstacle navigation
 - Weapon and upper body synchronization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game stability in crowded scenes
 - Network transport stability
 - Server-wide chat
-- Long-range shooting: player sees and engages targets beyond 300m through scope
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
