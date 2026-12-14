@@ -27,11 +27,11 @@ Overall: **59%** (+0% today).
 
 ## Latest news
 
+- **2026-12-14** — [Barely started, and we're already getting DDoSed](news/2026-12-14-ddos.md)
 - **2026-12-13** — [December 13: voice chat, carjacking and a 1,000 m shot](news/2026-12-13.md)
 - **2026-12-12** — [December 12: in-game chat, shot-out tyres and the first freeroam](news/2026-12-12.md)
 - **2026-12-12** — [A little bit of stats: the game client, taken apart](news/2026-12-12-game-stats.md)
 - **2026-12-11** — [December 11: 3,000 bots with room to spare, and the first server list](news/2026-12-11.md)
-- **2026-12-10** — [December 10: the city went empty, the server held 3,000](news/2026-12-10.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
