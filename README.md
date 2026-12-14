@@ -13,13 +13,13 @@ and the devlog. Source code is not published here.
 
 ## Progress
 
-Overall: **53%** (+-5% today).
+Overall: **54%** (+-4% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
 | 0 | Core: server, network, tools | `███████░░░` 72% |
 | 1 | Stripping story and single-player from the game | `████████░░` 78% |
-| 2 | Player sync | `███░░░░░░░` 32% |
+| 2 | Player sync | `███░░░░░░░` 34% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 59% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Weapon and upper body synchronization
 - Melee combat, gestures, and water
 - Smoother visuals in all conditions
 - Server performance optimization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Long-range shooting: player sees and engages targets beyond 300m through scope
 - Doors and interiors
 - Hit display improvements
-- Connection stability on game entry
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

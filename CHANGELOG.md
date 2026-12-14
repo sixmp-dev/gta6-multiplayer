@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-14
 
+- Weapon and upper body synchronization — *Player sync*
 - Melee combat, gestures, and water — *Player sync*
 - Smoother visuals in all conditions — *Core: server, network, tools*
 - Server performance optimization — *Player sync*
