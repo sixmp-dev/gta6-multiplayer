@@ -5,6 +5,9 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 ## 2026-12-14
 
 - Movement direction and pace accuracy — *Player sync*
+- Custom player clothing and physique — *Tools for server creators*
+- Network transport stability — *Core: server, network, tools*
+- Game stability in crowded scenes — *Player sync*
 - Seamless game entry without button press — *Core: server, network, tools*
 - Markers, world text, checkpoints — *Tools for server creators*
 - Server infrastructure foundation — *Core: server, network, tools*
@@ -16,8 +19,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-13
 
-- Game stability in crowded scenes — *Player sync*
-- Network transport stability — *Core: server, network, tools*
 - Server-wide chat — *Interface and communication*
 - Long-range shooting: player sees and engages targets beyond 300m through scope — *Player sync*
 - Doors and interiors — *Player sync*
@@ -59,7 +60,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Game Access via Launcher Ticket — *Launcher and website*
 - Own hero no longer says single-player lines; pain sounds stay — *Stripping story and single-player from the game*
 - No animals, birds or fish — *Stripping story and single-player from the game*
-- Custom player clothing and physique — *Tools for server creators*
 - Server online status and available slots visible externally — *Launcher and website*
 - Entity properties for gamemodes: attach, visibility, invulnerability, freeze — *Tools for server creators*
 - White flash on entry: prevent white frame at end of initial world load — *Stripping story and single-player from the game*

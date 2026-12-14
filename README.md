@@ -38,15 +38,15 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 ## Latest changes
 
 - Movement direction and pace accuracy
+- Custom player clothing and physique
+- Network transport stability
+- Game stability in crowded scenes
 - Seamless game entry without button press
 - Markers, world text, checkpoints
 - Server infrastructure foundation
 - Cover and obstacle navigation
 - Weapon and upper body synchronization
 - Melee combat, gestures, and water
-- Smoother visuals in all conditions
-- Server performance optimization
-- Game stability in crowded scenes
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
