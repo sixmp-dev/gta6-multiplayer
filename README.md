@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Movement direction and pace accuracy
 - Seamless game entry without button press
 - Markers, world text, checkpoints
 - Server infrastructure foundation
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Smoother visuals in all conditions
 - Server performance optimization
 - Game stability in crowded scenes
-- Network transport stability
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

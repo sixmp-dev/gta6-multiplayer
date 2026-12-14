@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-14
 
+- Movement direction and pace accuracy — *Player sync*
 - Seamless game entry without button press — *Core: server, network, tools*
 - Markers, world text, checkpoints — *Tools for server creators*
 - Server infrastructure foundation — *Core: server, network, tools*
