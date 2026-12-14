@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Server performance optimization
 - Game stability in crowded scenes
 - Network transport stability
 - Server-wide chat
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Connection stability on game entry
 - Shops, gas stations and world interactions removed
 - Server-placed objects and map blips
-- Client stability on crashes
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

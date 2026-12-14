@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-14
+
+- Server performance optimization — *Player sync*
+
 ## 2026-12-13
 
 - Game stability in crowded scenes — *Player sync*
