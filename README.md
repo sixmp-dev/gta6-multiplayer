@@ -19,7 +19,7 @@ Overall: **53%** (+-5% today).
 |---|-------|----------|
 | 0 | Core: server, network, tools | `███████░░░` 72% |
 | 1 | Stripping story and single-player from the game | `████████░░` 78% |
-| 2 | Player sync | `███░░░░░░░` 31% |
+| 2 | Player sync | `███░░░░░░░` 32% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 59% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Melee combat, gestures, and water
 - Smoother visuals in all conditions
 - Server performance optimization
 - Game stability in crowded scenes
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Doors and interiors
 - Hit display improvements
 - Connection stability on game entry
-- Shops, gas stations and world interactions removed
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
