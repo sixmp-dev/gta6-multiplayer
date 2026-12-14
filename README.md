@@ -17,7 +17,7 @@ Overall: **59%** (+0% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
-| 0 | Core: server, network, tools | `████████░░` 77% |
+| 0 | Core: server, network, tools | `████████░░` 78% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
 | 2 | Player sync | `████░░░░░░` 44% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Improved game character behaviour
 - Movement direction and pace accuracy
 - Custom player clothing and physique
 - Network transport stability
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Server infrastructure foundation
 - Cover and obstacle navigation
 - Weapon and upper body synchronization
-- Melee combat, gestures, and water
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
