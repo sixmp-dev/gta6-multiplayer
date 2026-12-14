@@ -19,7 +19,7 @@ Overall: **59%** (+0% today).
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 78% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
-| 2 | Player sync | `████░░░░░░` 45% |
+| 2 | Player sync | `█████░░░░░` 47% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Crouching and lateral movement
 - Player jump synchronization
 - Player appearance and marker customization
 - Improved game character behaviour
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game stability in crowded scenes
 - Seamless game entry without button press
 - Markers, world text, checkpoints
-- Server infrastructure foundation
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
