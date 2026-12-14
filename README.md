@@ -21,7 +21,7 @@ Overall: **59%** (+0% today).
 | 1 | Stripping story and single-player from the game | `████████░░` 78% |
 | 2 | Player sync | `████░░░░░░` 44% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
-| 4 | Interface and communication | `██████░░░░` 59% |
+| 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
 | 6 | Launcher and website | `██████░░░░` 55% |
 
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Seamless game entry without button press
 - Markers, world text, checkpoints
 - Server infrastructure foundation
 - Cover and obstacle navigation
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Server performance optimization
 - Game stability in crowded scenes
 - Network transport stability
-- Server-wide chat
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
