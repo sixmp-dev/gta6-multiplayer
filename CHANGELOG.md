@@ -4,9 +4,9 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-14
 
+- Player appearance and marker customization — *Tools for server creators*
 - Crouching and lateral movement — *Player sync*
 - Player jump synchronization — *Player sync*
-- Player appearance and marker customization — *Tools for server creators*
 - Improved game character behaviour — *Player sync*
 - Movement direction and pace accuracy — *Player sync*
 - Custom player clothing and physique — *Tools for server creators*
