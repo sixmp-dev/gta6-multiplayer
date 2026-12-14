@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-14
 
+- Smoother visuals in all conditions — *Core: server, network, tools*
 - Server performance optimization — *Player sync*
 
 ## 2026-12-13
@@ -25,7 +26,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Game server reports to master-list — *Launcher and website*
 - Master-list: backend tracks active servers — *Launcher and website*
 - Builds don't bloat disk storage — *Core: server, network, tools*
-- Smoother visuals in all conditions — *Core: server, network, tools*
 - Game profile data integrity — *Stripping story and single-player from the game*
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed — *Stripping story and single-player from the game*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
