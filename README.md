@@ -37,8 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Player appearance and marker customization
 - Player jump synchronization
+- Player appearance and marker customization
 - Improved game character behaviour
 - Movement direction and pace accuracy
 - Custom player clothing and physique
