@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Movement direction and pace accuracy — *Player sync*
 - Server stability under load — *Player sync*
 - Game mode changes time and weather on live server — *Tools for server creators*
 - Game world synchronization — *Player sync*
@@ -19,7 +20,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 ## 2026-12-14
 
 - Improved game character behaviour — *Player sync*
-- Movement direction and pace accuracy — *Player sync*
 - Custom player clothing and physique — *Tools for server creators*
 - Network transport stability — *Core: server, network, tools*
 - Seamless game entry without button press — *Core: server, network, tools*

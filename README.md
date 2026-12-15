@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Movement direction and pace accuracy
 - Server stability under load
 - Game mode changes time and weather on live server
 - Game world synchronization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game stability in crowded scenes
 - Crouching and lateral movement
 - Melee combat improvements
-- Player jump synchronization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
