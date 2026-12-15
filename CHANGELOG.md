@@ -2,10 +2,13 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-15
+
+- Crouching and lateral movement — *Player sync*
+
 ## 2026-12-14
 
 - Player appearance and marker customization — *Tools for server creators*
-- Crouching and lateral movement — *Player sync*
 - Player jump synchronization — *Player sync*
 - Improved game character behaviour — *Player sync*
 - Movement direction and pace accuracy — *Player sync*
