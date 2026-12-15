@@ -37,6 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Seamless game entry without button press
+- Network transport stability
 - Movement direction and pace accuracy
 - Server stability under load
 - Game mode changes time and weather on live server
@@ -45,8 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - How many players are visible nearby: 32 → 64 → 128
 - Parkour and climbing synchronization
 - Game stability in crowded scenes
-- Crouching and lateral movement
-- Melee combat improvements
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

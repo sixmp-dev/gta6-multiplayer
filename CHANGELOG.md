@@ -4,6 +4,8 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Seamless game entry without button press — *Core: server, network, tools*
+- Network transport stability — *Core: server, network, tools*
 - Movement direction and pace accuracy — *Player sync*
 - Server stability under load — *Player sync*
 - Game mode changes time and weather on live server — *Tools for server creators*
@@ -21,8 +23,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 - Improved game character behaviour — *Player sync*
 - Custom player clothing and physique — *Tools for server creators*
-- Network transport stability — *Core: server, network, tools*
-- Seamless game entry without button press — *Core: server, network, tools*
 - Markers, world text, checkpoints — *Tools for server creators*
 - Server infrastructure foundation — *Core: server, network, tools*
 - Cover and obstacle navigation — *Player sync*
