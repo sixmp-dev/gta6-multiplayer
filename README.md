@@ -37,16 +37,16 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Player state on server join
 - Game mode changes time and weather on live server
 - How many players are visible nearby: 32 → 64 → 128
 - Parkour and climbing synchronization
-- Melee combat improvements
 - Game stability in crowded scenes
+- Crouching and lateral movement
+- Melee combat improvements
 - Player jump synchronization
 - Player appearance and marker customization
-- Crouching and lateral movement
 - Improved game character behaviour
-- Movement direction and pace accuracy
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

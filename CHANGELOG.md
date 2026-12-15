@@ -4,14 +4,15 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Player state on server join — *Player sync*
 - Game mode changes time and weather on live server — *Tools for server creators*
 - How many players are visible nearby: 32 → 64 → 128 — *Player sync*
 - Parkour and climbing synchronization — *Player sync*
-- Melee combat improvements — *Player sync*
 - Game stability in crowded scenes — *Player sync*
+- Crouching and lateral movement — *Player sync*
+- Melee combat improvements — *Player sync*
 - Player jump synchronization — *Player sync*
 - Player appearance and marker customization — *Tools for server creators*
-- Crouching and lateral movement — *Player sync*
 
 ## 2026-12-14
 
