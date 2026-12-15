@@ -13,13 +13,13 @@ and the devlog. Source code is not published here.
 
 ## Progress
 
-Overall: **62%** (+3% today).
+Overall: **63%** (+4% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 80% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
-| 2 | Player sync | `██████░░░░` 57% |
+| 2 | Player sync | `██████░░░░` 58% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Cover system synchronization
 - Character gestures and animations
 - Seamless game entry without button press
 - Network transport stability
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game world synchronization
 - Player state on server join
 - How many players are visible nearby: 32 → 64 → 128
-- Parkour and climbing synchronization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
