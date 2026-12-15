@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Server stability under load
 - Game mode changes time and weather on live server
 - Game world synchronization
 - Player state on server join
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Crouching and lateral movement
 - Melee combat improvements
 - Player jump synchronization
-- Player appearance and marker customization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

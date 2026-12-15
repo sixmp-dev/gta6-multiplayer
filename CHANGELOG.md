@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Server stability under load — *Player sync*
 - Game mode changes time and weather on live server — *Tools for server creators*
 - Game world synchronization — *Player sync*
 - Player state on server join — *Player sync*
