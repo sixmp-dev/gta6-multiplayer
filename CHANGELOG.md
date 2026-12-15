@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Game world synchronization — *Player sync*
 - Player state on server join — *Player sync*
 - Game mode changes time and weather on live server — *Tools for server creators*
 - How many players are visible nearby: 32 → 64 → 128 — *Player sync*
@@ -90,7 +91,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Script key bindings and control blocking — *Interface and communication*
 - Players, vehicles and objects in server scripts — *Tools for server creators*
 - Single-player mechanics off: abilities, slow motion — *Stripping story and single-player from the game*
-- Game world synchronization — *Player sync*
 - Game functions for server scripts — *Tools for server creators*
 - Game phone and its apps removed — *Stripping story and single-player from the game*
 - Network connection reliability — *Core: server, network, tools*

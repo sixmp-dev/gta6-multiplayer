@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game world synchronization
 - Player state on server join
 - Game mode changes time and weather on live server
 - How many players are visible nearby: 32 → 64 → 128
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Melee combat improvements
 - Player jump synchronization
 - Player appearance and marker customization
-- Improved game character behaviour
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
