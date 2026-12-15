@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Game stability in crowded scenes — *Player sync*
 - Crouching and lateral movement — *Player sync*
 
 ## 2026-12-14
@@ -14,7 +15,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Movement direction and pace accuracy — *Player sync*
 - Custom player clothing and physique — *Tools for server creators*
 - Network transport stability — *Core: server, network, tools*
-- Game stability in crowded scenes — *Player sync*
 - Seamless game entry without button press — *Core: server, network, tools*
 - Markers, world text, checkpoints — *Tools for server creators*
 - Server infrastructure foundation — *Core: server, network, tools*

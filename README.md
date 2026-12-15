@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game stability in crowded scenes
 - Crouching and lateral movement
 - Player appearance and marker customization
 - Player jump synchronization
@@ -44,7 +45,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Movement direction and pace accuracy
 - Custom player clothing and physique
 - Network transport stability
-- Game stability in crowded scenes
 - Seamless game entry without button press
 - Markers, world text, checkpoints
 
