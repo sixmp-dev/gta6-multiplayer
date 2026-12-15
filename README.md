@@ -13,13 +13,13 @@ and the devlog. Source code is not published here.
 
 ## Progress
 
-Overall: **59%** (+0% today).
+Overall: **60%** (+1% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 78% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
-| 2 | Player sync | `█████░░░░░` 50% |
+| 2 | Player sync | `█████░░░░░` 51% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Melee combat improvements
 - Game stability in crowded scenes
 - Crouching and lateral movement
 - Player appearance and marker customization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Custom player clothing and physique
 - Network transport stability
 - Seamless game entry without button press
-- Markers, world text, checkpoints
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

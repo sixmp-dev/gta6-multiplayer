@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Melee combat improvements — *Player sync*
 - Game stability in crowded scenes — *Player sync*
 - Crouching and lateral movement — *Player sync*
 
