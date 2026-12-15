@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Character gestures and animations — *Player sync*
 - Seamless game entry without button press — *Core: server, network, tools*
 - Network transport stability — *Core: server, network, tools*
 - Movement direction and pace accuracy — *Player sync*

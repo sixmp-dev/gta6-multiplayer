@@ -19,7 +19,7 @@ Overall: **62%** (+3% today).
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 80% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
-| 2 | Player sync | `█████░░░░░` 54% |
+| 2 | Player sync | `██████░░░░` 55% |
 | 3 | Tools for server creators | `██████░░░░` 65% |
 | 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Character gestures and animations
 - Seamless game entry without button press
 - Network transport stability
 - Movement direction and pace accuracy
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Player state on server join
 - How many players are visible nearby: 32 → 64 → 128
 - Parkour and climbing synchronization
-- Game stability in crowded scenes
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
