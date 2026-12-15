@@ -40,9 +40,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Parkour and climbing synchronization
 - Melee combat improvements
 - Game stability in crowded scenes
-- Crouching and lateral movement
-- Player appearance and marker customization
 - Player jump synchronization
+- Player appearance and marker customization
+- Crouching and lateral movement
 - Improved game character behaviour
 - Movement direction and pace accuracy
 - Custom player clothing and physique
