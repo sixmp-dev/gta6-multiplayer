@@ -13,7 +13,7 @@ and the devlog. Source code is not published here.
 
 ## Progress
 
-Overall: **60%** (+1% today).
+Overall: **61%** (+2% today).
 
 | # | Stage | Progress |
 |---|-------|----------|
