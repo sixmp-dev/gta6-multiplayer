@@ -37,9 +37,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game mode changes time and weather on live server
 - Game world synchronization
 - Player state on server join
-- Game mode changes time and weather on live server
 - How many players are visible nearby: 32 → 64 → 128
 - Parkour and climbing synchronization
 - Game stability in crowded scenes

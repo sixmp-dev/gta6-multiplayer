@@ -4,9 +4,9 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- Game mode changes time and weather on live server — *Tools for server creators*
 - Game world synchronization — *Player sync*
 - Player state on server join — *Player sync*
-- Game mode changes time and weather on live server — *Tools for server creators*
 - How many players are visible nearby: 32 → 64 → 128 — *Player sync*
 - Parkour and climbing synchronization — *Player sync*
 - Game stability in crowded scenes — *Player sync*
