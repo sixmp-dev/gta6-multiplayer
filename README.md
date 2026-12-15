@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- How many players are visible nearby: 32 → 64 → 128
 - Parkour and climbing synchronization
 - Melee combat improvements
 - Game stability in crowded scenes
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Improved game character behaviour
 - Movement direction and pace accuracy
 - Custom player clothing and physique
-- Network transport stability
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

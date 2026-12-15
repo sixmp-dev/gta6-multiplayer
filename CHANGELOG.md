@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
+- How many players are visible nearby: 32 → 64 → 128 — *Player sync*
 - Parkour and climbing synchronization — *Player sync*
 - Melee combat improvements — *Player sync*
 - Game stability in crowded scenes — *Player sync*
@@ -65,7 +66,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Death, respawn and saves controlled by the server — *Stripping story and single-player from the game*
 - Map, hints and pause menu without single-player — *Stripping story and single-player from the game*
 - Network interaction reliability — *Tools for server creators*
-- How many players are visible nearby: 32 → 64 → 128 — *Player sync*
 - Game Access via Launcher Ticket — *Launcher and website*
 - Own hero no longer says single-player lines; pain sounds stay — *Stripping story and single-player from the game*
 - No animals, birds or fish — *Stripping story and single-player from the game*
