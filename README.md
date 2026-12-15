@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Parkour and climbing synchronization
 - Melee combat improvements
 - Game stability in crowded scenes
 - Crouching and lateral movement
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Movement direction and pace accuracy
 - Custom player clothing and physique
 - Network transport stability
-- Seamless game entry without button press
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
