@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-16
 
+- Vehicle location events and getOccupants in gamemode — *Tools for server creators*
 - Network interaction reliability — *Tools for server creators*
 - Seamless game entry without button press — *Core: server, network, tools*
 
@@ -57,7 +58,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Game profile data integrity — *Stripping story and single-player from the game*
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed — *Stripping story and single-player from the game*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
-- Vehicle location events and getOccupants in gamemode — *Tools for server creators*
 - Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - Match start without unnecessary delays — *Core: server, network, tools*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*

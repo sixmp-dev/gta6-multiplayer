@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Vehicle location events and getOccupants in gamemode
 - Network interaction reliability
 - Seamless game entry without button press
 - Cover system synchronization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Server stability under load
 - Game mode changes time and weather on live server
 - Game world synchronization
-- Player state on server join
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
