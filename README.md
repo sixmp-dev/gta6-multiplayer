@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Match start without unnecessary delays
 - Gamemode damage events: cancel or modify damage
 - Vehicle location events and getOccupants in gamemode
 - Network interaction reliability
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Network transport stability
 - Movement direction and pace accuracy
 - Server stability under load
-- Game mode changes time and weather on live server
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
