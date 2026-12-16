@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-16
 
+- Custom player clothing and physique — *Tools for server creators*
 - Match start without unnecessary delays — *Core: server, network, tools*
 - Gamemode damage events: cancel or modify damage — *Tools for server creators*
 - Vehicle location events and getOccupants in gamemode — *Tools for server creators*
@@ -31,7 +32,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 ## 2026-12-14
 
 - Improved game character behaviour — *Player sync*
-- Custom player clothing and physique — *Tools for server creators*
 - Markers, world text, checkpoints — *Tools for server creators*
 - Server infrastructure foundation — *Core: server, network, tools*
 - Cover and obstacle navigation — *Player sync*

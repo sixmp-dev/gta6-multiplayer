@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Custom player clothing and physique
 - Match start without unnecessary delays
 - Gamemode damage events: cancel or modify damage
 - Vehicle location events and getOccupants in gamemode
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Character gestures and animations
 - Network transport stability
 - Movement direction and pace accuracy
-- Server stability under load
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
