@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-16
 
+- Gamemode damage events: cancel or modify damage — *Tools for server creators*
 - Vehicle location events and getOccupants in gamemode — *Tools for server creators*
 - Network interaction reliability — *Tools for server creators*
 - Seamless game entry without button press — *Core: server, network, tools*

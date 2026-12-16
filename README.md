@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Gamemode damage events: cancel or modify damage
 - Vehicle location events and getOccupants in gamemode
 - Network interaction reliability
 - Seamless game entry without button press
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Movement direction and pace accuracy
 - Server stability under load
 - Game mode changes time and weather on live server
-- Game world synchronization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
