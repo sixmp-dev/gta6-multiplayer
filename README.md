@@ -37,9 +37,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Seamless game entry without button press
 - Cover system synchronization
 - Character gestures and animations
-- Seamless game entry without button press
 - Network transport stability
 - Movement direction and pace accuracy
 - Server stability under load

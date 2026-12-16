@@ -2,11 +2,14 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-16
+
+- Seamless game entry without button press — *Core: server, network, tools*
+
 ## 2026-12-15
 
 - Cover system synchronization — *Player sync*
 - Character gestures and animations — *Player sync*
-- Seamless game entry without button press — *Core: server, network, tools*
 - Network transport stability — *Core: server, network, tools*
 - Movement direction and pace accuracy — *Player sync*
 - Server stability under load — *Player sync*
