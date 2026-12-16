@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Network interaction reliability
 - Seamless game entry without button press
 - Cover system synchronization
 - Character gestures and animations
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game mode changes time and weather on live server
 - Game world synchronization
 - Player state on server join
-- How many players are visible nearby: 32 → 64 → 128
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
