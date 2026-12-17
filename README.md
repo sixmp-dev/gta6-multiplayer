@@ -37,9 +37,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Melee combat improvements
 - Cancellable damage events in scripts
 - Game mode provides weapons and tracks player death and respawn
-- Melee combat improvements
 - Custom player clothing and physique
 - Match start without unnecessary delays
 - Gamemode damage events: cancel or modify damage
