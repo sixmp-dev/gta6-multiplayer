@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game mode provides weapons and tracks player death and respawn
 - Melee combat improvements
 - Custom player clothing and physique
 - Match start without unnecessary delays
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Seamless game entry without button press
 - Cover system synchronization
 - Character gestures and animations
-- Network transport stability
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

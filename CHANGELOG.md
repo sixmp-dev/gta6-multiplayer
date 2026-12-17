@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-17
 
+- Game mode provides weapons and tracks player death and respawn — *Tools for server creators*
 - Melee combat improvements — *Player sync*
 
 ## 2026-12-16
