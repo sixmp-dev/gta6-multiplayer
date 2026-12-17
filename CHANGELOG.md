@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-17
+
+- Melee combat improvements — *Player sync*
+
 ## 2026-12-16
 
 - Custom player clothing and physique — *Tools for server creators*
@@ -25,7 +29,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Parkour and climbing synchronization — *Player sync*
 - Game stability in crowded scenes — *Player sync*
 - Crouching and lateral movement — *Player sync*
-- Melee combat improvements — *Player sync*
 - Player jump synchronization — *Player sync*
 - Player appearance and marker customization — *Tools for server creators*
 

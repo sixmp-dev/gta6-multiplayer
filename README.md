@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Melee combat improvements
 - Custom player clothing and physique
 - Match start without unnecessary delays
 - Gamemode damage events: cancel or modify damage
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Cover system synchronization
 - Character gestures and animations
 - Network transport stability
-- Movement direction and pace accuracy
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
