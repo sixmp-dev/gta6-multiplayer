@@ -20,7 +20,7 @@ Overall: **66%** (+1% today).
 | 0 | Core: server, network, tools | `████████░░` 80% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
 | 2 | Player sync | `██████░░░░` 61% |
-| 3 | Tools for server creators | `███████░░░` 71% |
+| 3 | Tools for server creators | `███████░░░` 72% |
 | 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
 | 6 | Launcher and website | `██████░░░░` 55% |
@@ -37,9 +37,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Cancellable damage events in scripts
 - Game mode provides weapons and tracks player death and respawn
 - Melee combat improvements
-- Cancellable damage events in scripts
 - Custom player clothing and physique
 - Match start without unnecessary delays
 - Gamemode damage events: cancel or modify damage
