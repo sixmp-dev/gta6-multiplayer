@@ -20,7 +20,7 @@ Overall: **67%** (+1% today).
 | 0 | Core: server, network, tools | `████████░░` 80% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
 | 2 | Player sync | `██████░░░░` 61% |
-| 3 | Tools for server creators | `████████░░` 76% |
+| 3 | Tools for server creators | `████████░░` 77% |
 | 4 | Interface and communication | `██████░░░░` 62% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
 | 6 | Launcher and website | `██████░░░░` 55% |
