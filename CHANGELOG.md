@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-18
+
+- Vehicle synchronization — *Player sync*
+
 ## 2026-12-17
 
 - Cancellable damage events in scripts — *Tools for server creators*

@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Vehicle synchronization
 - Cancellable damage events in scripts
 - Game mode provides weapons and tracks player death and respawn
 - Melee combat improvements
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Vehicle location events and getOccupants in gamemode
 - Network interaction reliability
 - Seamless game entry without button press
-- Cover system synchronization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
