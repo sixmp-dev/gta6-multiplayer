@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-18
 
+- Shooting: weapons, aiming, firing, damage, death — *Player sync*
 - Vehicle synchronization — *Player sync*
 
 ## 2026-12-17

@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Shooting: weapons, aiming, firing, damage, death
 - Vehicle synchronization
 - Cancellable damage events in scripts
 - Game mode provides weapons and tracks player death and respawn
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Gamemode damage events: cancel or modify damage
 - Vehicle location events and getOccupants in gamemode
 - Network interaction reliability
-- Seamless game entry without button press
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
