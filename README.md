@@ -19,7 +19,7 @@ Overall: **67%** (+1% today).
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 80% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
-| 2 | Player sync | `██████░░░░` 61% |
+| 2 | Player sync | `██████░░░░` 62% |
 | 3 | Tools for server creators | `████████░░` 77% |
 | 4 | Interface and communication | `██████░░░░` 64% |
 | 5 | First gameplay features | `██░░░░░░░░` 21% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Weapon reload synchronization
 - Player jump synchronization
 - Game mode teleports player to Find Your Own Land point
 - Shooting: weapons, aiming, firing, damage, death
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Melee combat improvements
 - Custom player clothing and physique
 - Match start without unnecessary delays
-- Gamemode damage events: cancel or modify damage
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

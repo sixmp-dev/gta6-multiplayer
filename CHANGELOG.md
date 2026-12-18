@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-18
 
+- Weapon reload synchronization — *Player sync*
 - Player jump synchronization — *Player sync*
 - Game mode teleports player to Find Your Own Land point — *Tools for server creators*
 - Shooting: weapons, aiming, firing, damage, death — *Player sync*
