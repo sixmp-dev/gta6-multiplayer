@@ -27,11 +27,11 @@ Overall: **67%** (+1% today).
 
 ## Latest news
 
+- **2026-12-18** — [Body armour, steady motorcycles and fights without phantom punches](news/2026-12-18-2026-12-17.md)
 - **2026-12-17** — [December 16: 400 commits in one task — what actually got done](news/2026-12-17-2026-12-16.md)
 - **2026-12-15** — [December 15: cover, vaulting railings and changing weather](news/2026-12-15.md)
 - **2026-12-14** — [December 14: the cut prone mechanic and what pedestrians remember about you](news/2026-12-14.md)
 - **2026-12-14** — [Barely started, and we're already getting DDoSed](news/2026-12-14-ddos.md)
-- **2026-12-13** — [December 13: voice chat, carjacking and a 1,000 m shot](news/2026-12-13.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
