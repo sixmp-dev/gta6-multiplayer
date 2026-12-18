@@ -22,7 +22,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Gamemode damage events: cancel or modify damage — *Tools for server creators*
 - Vehicle location events and getOccupants in gamemode — *Tools for server creators*
 - Network interaction reliability — *Tools for server creators*
-- Seamless game entry without button press — *Core: server, network, tools*
+- Faster game entry — *Core: server, network, tools*
 
 ## 2026-12-15
 
@@ -67,13 +67,13 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Game server reports to master-list — *Launcher and website*
 - Master-list: backend tracks active servers — *Launcher and website*
-- Builds don't bloat disk storage — *Core: server, network, tools*
+- Development tools — *Core: server, network, tools*
 - Game profile data integrity — *Stripping story and single-player from the game*
 - Hero needs off: hunger, sleep and calories have no effect, body shape stays fixed — *Stripping story and single-player from the game*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
 - Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
-- Server Port by Slot Number — *Core: server, network, tools*
+- Development tools — *Core: server, network, tools*
 - Server environment stability — *Tools for server creators*
 - Game mode lifecycle: launch, stop, join — *Tools for server creators*
 - Respawn mechanics stability — *Stripping story and single-player from the game*
