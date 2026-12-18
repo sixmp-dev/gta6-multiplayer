@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Player jump synchronization
 - Game mode teleports player to Find Your Own Land point
 - Shooting: weapons, aiming, firing, damage, death
 - Vehicle synchronization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Custom player clothing and physique
 - Match start without unnecessary delays
 - Gamemode damage events: cancel or modify damage
-- Vehicle location events and getOccupants in gamemode
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

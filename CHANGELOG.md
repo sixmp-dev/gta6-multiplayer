@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-18
 
+- Player jump synchronization — *Player sync*
 - Game mode teleports player to Find Your Own Land point — *Tools for server creators*
 - Shooting: weapons, aiming, firing, damage, death — *Player sync*
 - Vehicle synchronization — *Player sync*
@@ -37,7 +38,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Parkour and climbing synchronization — *Player sync*
 - Game stability in crowded scenes — *Player sync*
 - Crouching and lateral movement — *Player sync*
-- Player jump synchronization — *Player sync*
 - Player appearance and marker customization — *Tools for server creators*
 
 ## 2026-12-14
