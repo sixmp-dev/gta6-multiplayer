@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- On foot: walking, running, crouching
 - Weapon reload synchronization
 - Player jump synchronization
 - Game mode teleports player to Find Your Own Land point
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game mode provides weapons and tracks player death and respawn
 - Melee combat improvements
 - Custom player clothing and physique
-- Match start without unnecessary delays
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

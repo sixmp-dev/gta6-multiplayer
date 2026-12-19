@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-19
+
+- On foot: walking, running, crouching — *Player sync*
+
 ## 2026-12-18
 
 - Weapon reload synchronization — *Player sync*
