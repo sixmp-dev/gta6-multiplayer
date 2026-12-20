@@ -4,6 +4,8 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-20
 
+- Login service online — *Launcher and website*
+- Server online status and available slots visible externally — *Launcher and website*
 - Character gestures and animations — *Player sync*
 - Police and wanted level off — *Stripping story and single-player from the game*
 - Planes and helicopters — *Player sync*
@@ -79,7 +81,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Game Access via Launcher Ticket — *Launcher and website*
 - Own hero no longer says single-player lines; pain sounds stay — *Stripping story and single-player from the game*
 - No animals, birds or fish — *Stripping story and single-player from the game*
-- Server online status and available slots visible externally — *Launcher and website*
 - Entity properties for gamemodes: attach, visibility, invulnerability, freeze — *Tools for server creators*
 - White flash on entry: prevent white frame at end of initial world load — *Stripping story and single-player from the game*
 - Game progress protection — *Stripping story and single-player from the game*

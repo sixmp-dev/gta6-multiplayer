@@ -23,7 +23,7 @@ Overall: **67%** (+0% today).
 | 3 | Tools for server creators | `████████░░` 77% |
 | 4 | Interface and communication | `██████░░░░` 64% |
 | 5 | First gameplay features | `████░░░░░░` 40% |
-| 6 | Launcher and website | `██████░░░░` 55% |
+| 6 | Launcher and website | `██████░░░░` 58% |
 
 ## Latest news
 
@@ -37,6 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Login service online
+- Server online status and available slots visible externally
 - Character gestures and animations
 - Police and wanted level off
 - Planes and helicopters
@@ -45,8 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Weapon reload synchronization
 - Player jump synchronization
 - Shooting: weapons, aiming, firing, damage, death
-- Vehicle synchronization
-- Melee combat improvements
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
