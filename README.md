@@ -27,11 +27,11 @@ Overall: **67%** (+0% today).
 
 ## Latest news
 
+- **2026-12-20** — [A little cringe from our early playtests](news/2026-12-20-early-tests.md)
 - **2026-12-19** — [You can now watch the team work live — six.mp/live](news/2026-12-19-live-page.md)
 - **2026-12-18** — [December 18: grenades, burning cars and teleporting anywhere on the map](news/2026-12-18.md)
 - **2026-12-18** — [Body armour, steady motorcycles and fights without phantom punches](news/2026-12-18-2026-12-17.md)
 - **2026-12-17** — [December 16: 400 commits in one task — what actually got done](news/2026-12-17-2026-12-16.md)
-- **2026-12-15** — [December 15: cover, vaulting railings and changing weather](news/2026-12-15.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
