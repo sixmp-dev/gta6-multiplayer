@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-20
 
+- Police and wanted level off — *Stripping story and single-player from the game*
 - Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Planes and helicopters — *Player sync*
 - Improved game character behaviour — *Player sync*
