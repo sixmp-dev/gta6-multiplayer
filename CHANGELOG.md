@@ -60,12 +60,12 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 ## 2026-12-12
 
 - Client stability on crashes — *Core: server, network, tools*
-- Development tools — *Core: server, network, tools*
+- Reducing build disk usage — *Core: server, network, tools*
 - Game profile data integrity — *Stripping story and single-player from the game*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
 - Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
-- Development tools — *Core: server, network, tools*
+- Test server connection settings — *Core: server, network, tools*
 - Server environment stability — *Tools for server creators*
 - Respawn mechanics stability — *Stripping story and single-player from the game*
 - Reconnect button after kick or refusal — *Launcher and website*
