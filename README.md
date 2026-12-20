@@ -37,6 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Improved game character behaviour
+- Player appearance and marker customization
 - On foot: walking, running, crouching
 - Weapon reload synchronization
 - Player jump synchronization
@@ -45,8 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Vehicle synchronization
 - Cancellable damage events in scripts
 - Game mode provides weapons and tracks player death and respawn
-- Melee combat improvements
-- Custom player clothing and physique
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

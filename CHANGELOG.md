@@ -2,6 +2,11 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-20
+
+- Improved game character behaviour — *Player sync*
+- Player appearance and marker customization — *Tools for server creators*
+
 ## 2026-12-19
 
 - On foot: walking, running, crouching — *Player sync*
@@ -43,11 +48,9 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Parkour and climbing synchronization — *Player sync*
 - Game stability in crowded scenes — *Player sync*
 - Crouching and lateral movement — *Player sync*
-- Player appearance and marker customization — *Tools for server creators*
 
 ## 2026-12-14
 
-- Improved game character behaviour — *Player sync*
 - Markers, world text, checkpoints — *Tools for server creators*
 - Server infrastructure foundation — *Core: server, network, tools*
 - Cover and obstacle navigation — *Player sync*
