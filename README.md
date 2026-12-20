@@ -39,14 +39,14 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 - Character gestures and animations
 - Police and wanted level off
-- Story off: missions, cutscenes, messages
 - Planes and helicopters
 - Improved game character behaviour
 - Player appearance and marker customization
-- On foot: walking, running, crouching
 - Weapon reload synchronization
 - Player jump synchronization
-- Game mode teleports player to Find Your Own Land point
+- Shooting: weapons, aiming, firing, damage, death
+- Vehicle synchronization
+- Melee combat improvements
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
