@@ -19,7 +19,7 @@ Overall: **67%** (+0% today).
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 80% |
 | 1 | Stripping story and single-player from the game | `████████░░` 80% |
-| 2 | Player sync | `██████░░░░` 62% |
+| 2 | Player sync | `██████░░░░` 63% |
 | 3 | Tools for server creators | `████████░░` 77% |
 | 4 | Interface and communication | `██████░░░░` 64% |
 | 5 | First gameplay features | `███░░░░░░░` 33% |
@@ -37,6 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Story off: missions, cutscenes, messages
+- Planes and helicopters
 - Improved game character behaviour
 - Player appearance and marker customization
 - On foot: walking, running, crouching
@@ -45,8 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game mode teleports player to Find Your Own Land point
 - Shooting: weapons, aiming, firing, damage, death
 - Vehicle synchronization
-- Cancellable damage events in scripts
-- Game mode provides weapons and tracks player death and respawn
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

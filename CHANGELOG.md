@@ -4,6 +4,8 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-20
 
+- Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
+- Planes and helicopters — *Player sync*
 - Improved game character behaviour — *Player sync*
 - Player appearance and marker customization — *Tools for server creators*
 
@@ -72,7 +74,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 - Server-placed objects and map blips — *Tools for server creators*
 - Client stability on crashes — *Core: server, network, tools*
-- Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Game server reports to master-list — *Launcher and website*
 - Master-list: backend tracks active servers — *Launcher and website*
 - Development tools — *Core: server, network, tools*
