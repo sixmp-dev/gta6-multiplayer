@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Character gestures and animations
 - Police and wanted level off
 - Story off: missions, cutscenes, messages
 - Planes and helicopters
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Weapon reload synchronization
 - Player jump synchronization
 - Game mode teleports player to Find Your Own Land point
-- Shooting: weapons, aiming, firing, damage, death
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

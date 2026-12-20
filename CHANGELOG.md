@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-20
 
+- Character gestures and animations — *Player sync*
 - Police and wanted level off — *Stripping story and single-player from the game*
 - Story off: missions, cutscenes, messages — *Stripping story and single-player from the game*
 - Planes and helicopters — *Player sync*
@@ -40,7 +41,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 ## 2026-12-15
 
 - Cover system synchronization — *Player sync*
-- Character gestures and animations — *Player sync*
 - Network transport stability — *Core: server, network, tools*
 - Movement direction and pace accuracy — *Player sync*
 - Server stability under load — *Player sync*
