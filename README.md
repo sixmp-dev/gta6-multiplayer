@@ -22,7 +22,7 @@ Overall: **67%** (+0% today).
 | 2 | Player sync | `██████░░░░` 62% |
 | 3 | Tools for server creators | `████████░░` 77% |
 | 4 | Interface and communication | `██████░░░░` 64% |
-| 5 | First gameplay features | `██░░░░░░░░` 21% |
+| 5 | First gameplay features | `███░░░░░░░` 33% |
 | 6 | Launcher and website | `██████░░░░` 55% |
 
 ## Latest news
