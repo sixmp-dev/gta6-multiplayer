@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Weapon and item wheel: only what's needed
 - Player sees reason for rejection, ban, or kick
 - Server performance under load
 - Game profile data integrity
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Police and wanted level off
 - Planes and helicopters
 - Improved game character behaviour
-- Player appearance and marker customization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

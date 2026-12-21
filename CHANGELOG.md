@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-21
 
+- Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - Player sees reason for rejection, ban, or kick — *Launcher and website*
 - Server performance under load — *Core: server, network, tools*
 - Game profile data integrity — *Stripping story and single-player from the game*
@@ -68,7 +69,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Client stability on crashes — *Core: server, network, tools*
 - Reducing build disk usage — *Core: server, network, tools*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
-- Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Test server connection settings — *Core: server, network, tools*
 - Server environment stability — *Tools for server creators*
