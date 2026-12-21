@@ -4,8 +4,9 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-21
 
-- Game profile data integrity — *Stripping story and single-player from the game*
 - Player sees reason for rejection, ban, or kick — *Launcher and website*
+- Server performance under load — *Core: server, network, tools*
+- Game profile data integrity — *Stripping story and single-player from the game*
 
 ## 2026-12-20
 
@@ -74,7 +75,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Respawn mechanics stability — *Stripping story and single-player from the game*
 - Reconnect button after kick or refusal — *Launcher and website*
 - Server stability under high load — *Core: server, network, tools*
-- Server performance under load — *Core: server, network, tools*
 - Looks and clothing — *Player sync*
 
 ## 2026-12-11

@@ -37,8 +37,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Game profile data integrity
 - Player sees reason for rejection, ban, or kick
+- Server performance under load
+- Game profile data integrity
 - Login service online
 - Server online status and available slots visible externally
 - Character gestures and animations
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Planes and helicopters
 - Improved game character behaviour
 - Player appearance and marker customization
-- Weapon reload synchronization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
