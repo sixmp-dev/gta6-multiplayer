@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-21
+
+- Player sees reason for rejection, ban, or kick — *Launcher and website*
+
 ## 2026-12-20
 
 - Login service online — *Launcher and website*
@@ -70,7 +74,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Respawn mechanics stability — *Stripping story and single-player from the game*
 - Reconnect button after kick or refusal — *Launcher and website*
 - Server stability under high load — *Core: server, network, tools*
-- Player sees reason for rejection, ban, or kick — *Launcher and website*
 - Server performance under load — *Core: server, network, tools*
 - Looks and clothing — *Player sync*
 

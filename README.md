@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Player sees reason for rejection, ban, or kick
 - Login service online
 - Server online status and available slots visible externally
 - Character gestures and animations
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Player appearance and marker customization
 - Weapon reload synchronization
 - Player jump synchronization
-- Shooting: weapons, aiming, firing, damage, death
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
