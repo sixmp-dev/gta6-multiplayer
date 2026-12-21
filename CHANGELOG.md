@@ -4,8 +4,8 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-21
 
-- Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - Player sees reason for rejection, ban, or kick — *Launcher and website*
+- Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
 - Server performance under load — *Core: server, network, tools*
 - Game profile data integrity — *Stripping story and single-player from the game*
 

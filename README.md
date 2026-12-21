@@ -37,8 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Weapon and item wheel: only what's needed
 - Player sees reason for rejection, ban, or kick
+- Weapon and item wheel: only what's needed
 - Server performance under load
 - Game profile data integrity
 - Login service online
