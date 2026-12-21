@@ -27,11 +27,11 @@ Overall: **67%** (+0% today).
 
 ## Latest news
 
+- **2026-12-21** — [Ooooh, let’s go!](news/2026-12-21-opus-5-6.md)
 - **2026-12-20** — [GTA 6 multiplayer: freeroam in the six.mp pre-alpha](news/2026-12-20.md)
 - **2026-12-20** — [Testing fire sync](news/2026-12-20-fire-sync.md)
 - **2026-12-20** — [A little cringe from our early playtests](news/2026-12-20-early-tests.md)
 - **2026-12-19** — [You can now watch the team work live — six.mp/live](news/2026-12-19-live-page.md)
-- **2026-12-18** — [December 18: grenades, burning cars and teleporting anywhere on the map](news/2026-12-18.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
