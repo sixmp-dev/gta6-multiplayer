@@ -18,7 +18,7 @@ Overall: **67%** (+0% today).
 | # | Stage | Progress |
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 84% |
-| 1 | Stripping story and single-player from the game | `████████░░` 80% |
+| 1 | Stripping story and single-player from the game | `████████░░` 81% |
 | 2 | Player sync | `██████░░░░` 63% |
 | 3 | Tools for server creators | `████████░░` 77% |
 | 4 | Interface and communication | `██████░░░░` 64% |
@@ -37,10 +37,10 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game profile data integrity
 - Player sees reason for rejection, ban, or kick
 - Weapon and item wheel: only what's needed
 - Server performance under load
-- Game profile data integrity
 - Login service online
 - Server online status and available slots visible externally
 - Character gestures and animations
