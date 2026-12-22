@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Server-wide chat
 - No ambient population: people, traffic, planes, boats
 - Game functions for server scripts
 - Police and wanted level off
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Shooting: weapons, aiming, firing, damage, death
 - Game profile data integrity
 - Player sees reason for rejection, ban, or kick
-- Weapon and item wheel: only what's needed
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-22
 
+- Server-wide chat — *Interface and communication*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Game functions for server scripts — *Tools for server creators*
 - Police and wanted level off — *Stripping story and single-player from the game*
@@ -65,7 +66,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-13
 
-- Server-wide chat — *Interface and communication*
 - Doors and interiors — *Player sync*
 - Hit display improvements — *Player sync*
 - Connection stability on game entry — *Core: server, network, tools*
