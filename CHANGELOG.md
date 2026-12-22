@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-22
+
+- Shooting: weapons, aiming, firing, damage, death — *Player sync*
+
 ## 2026-12-21
 
 - Game profile data integrity — *Stripping story and single-player from the game*
@@ -23,7 +27,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 - Weapon reload synchronization — *Player sync*
 - Player jump synchronization — *Player sync*
-- Shooting: weapons, aiming, firing, damage, death — *Player sync*
 - Vehicle synchronization — *Player sync*
 
 ## 2026-12-17

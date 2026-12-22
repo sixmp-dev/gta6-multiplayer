@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Shooting: weapons, aiming, firing, damage, death
 - Game profile data integrity
 - Player sees reason for rejection, ban, or kick
 - Weapon and item wheel: only what's needed
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Character gestures and animations
 - Police and wanted level off
 - Planes and helicopters
-- Improved game character behaviour
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
