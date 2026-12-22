@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-22
 
+- No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Shooting: weapons, aiming, firing, damage, death — *Player sync*
 
 ## 2026-12-21
@@ -72,7 +73,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Client stability on crashes — *Core: server, network, tools*
 - Reducing build disk usage — *Core: server, network, tools*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
-- No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Test server connection settings — *Core: server, network, tools*
 - Server environment stability — *Tools for server creators*
 - Respawn mechanics stability — *Stripping story and single-player from the game*

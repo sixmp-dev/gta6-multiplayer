@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- No ambient population: people, traffic, planes, boats
 - Shooting: weapons, aiming, firing, damage, death
 - Game profile data integrity
 - Player sees reason for rejection, ban, or kick
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Server online status and available slots visible externally
 - Character gestures and animations
 - Police and wanted level off
-- Planes and helicopters
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
