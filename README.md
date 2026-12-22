@@ -37,12 +37,12 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- No ambient population: people, traffic, planes, boats
 - Game functions for server scripts
 - Police and wanted level off
 - Faster game entry
 - Server scripts running in the player's game
 - Server performance optimization
-- No ambient population: people, traffic, planes, boats
 - Shooting: weapons, aiming, firing, damage, death
 - Game profile data integrity
 - Player sees reason for rejection, ban, or kick
