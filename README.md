@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Server performance optimization
 - No ambient population: people, traffic, planes, boats
 - Shooting: weapons, aiming, firing, damage, death
 - Game profile data integrity
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Login service online
 - Server online status and available slots visible externally
 - Character gestures and animations
-- Police and wanted level off
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

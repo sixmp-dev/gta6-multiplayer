@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-22
 
+- Server performance optimization — *Player sync*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Shooting: weapons, aiming, firing, damage, death — *Player sync*
 
@@ -59,7 +60,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Weapon and upper body synchronization — *Player sync*
 - Melee combat, gestures, and water — *Player sync*
 - Smoother visuals in all conditions — *Core: server, network, tools*
-- Server performance optimization — *Player sync*
 
 ## 2026-12-13
 
