@@ -18,7 +18,7 @@ Overall: **67%** (+0% today).
 | # | Stage | Progress |
 |---|-------|----------|
 | 0 | Core: server, network, tools | `████████░░` 84% |
-| 1 | Stripping story and single-player from the game | `████████░░` 83% |
+| 1 | Stripping story and single-player from the game | `████████░░` 84% |
 | 2 | Player sync | `██████░░░░` 63% |
 | 3 | Tools for server creators | `████████░░` 77% |
 | 4 | Interface and communication | `██████░░░░` 64% |
