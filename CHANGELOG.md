@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-22
 
+- Game functions for server scripts — *Tools for server creators*
 - Police and wanted level off — *Stripping story and single-player from the game*
 - Faster game entry — *Core: server, network, tools*
 - Server scripts running in the player's game — *Tools for server creators*
@@ -105,7 +106,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Smoother gameplay with server scripts — *Tools for server creators*
 - Players, vehicles and objects in server scripts — *Tools for server creators*
 - Single-player mechanics off: abilities, slow motion — *Stripping story and single-player from the game*
-- Game functions for server scripts — *Tools for server creators*
 - Game phone and its apps removed — *Stripping story and single-player from the game*
 - Network connection reliability — *Core: server, network, tools*
 - Server load: mass shooting — *Core: server, network, tools*

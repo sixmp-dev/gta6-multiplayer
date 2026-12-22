@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game functions for server scripts
 - Police and wanted level off
 - Faster game entry
 - Server scripts running in the player's game
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game profile data integrity
 - Player sees reason for rejection, ban, or kick
 - Weapon and item wheel: only what's needed
-- Server performance under load
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
