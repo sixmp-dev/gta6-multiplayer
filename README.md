@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Server scripts running in the player's game
 - Server performance optimization
 - No ambient population: people, traffic, planes, boats
 - Shooting: weapons, aiming, firing, damage, death
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Server performance under load
 - Login service online
 - Server online status and available slots visible externally
-- Character gestures and animations
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

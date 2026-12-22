@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-22
 
+- Server scripts running in the player's game — *Tools for server creators*
 - Server performance optimization — *Player sync*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Shooting: weapons, aiming, firing, damage, death — *Player sync*
