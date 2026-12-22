@@ -37,6 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Police and wanted level off
+- Faster game entry
 - Server scripts running in the player's game
 - Server performance optimization
 - No ambient population: people, traffic, planes, boats
@@ -45,8 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Player sees reason for rejection, ban, or kick
 - Weapon and item wheel: only what's needed
 - Server performance under load
-- Login service online
-- Server online status and available slots visible externally
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

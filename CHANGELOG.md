@@ -4,6 +4,8 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-22
 
+- Police and wanted level off — *Stripping story and single-player from the game*
+- Faster game entry — *Core: server, network, tools*
 - Server scripts running in the player's game — *Tools for server creators*
 - Server performance optimization — *Player sync*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
@@ -21,7 +23,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Login service online — *Launcher and website*
 - Server online status and available slots visible externally — *Launcher and website*
 - Character gestures and animations — *Player sync*
-- Police and wanted level off — *Stripping story and single-player from the game*
 - Planes and helicopters — *Player sync*
 - Improved game character behaviour — *Player sync*
 - Player appearance and marker customization — *Tools for server creators*
@@ -40,7 +41,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 - Match start without unnecessary delays — *Core: server, network, tools*
 - Network interaction reliability — *Tools for server creators*
-- Faster game entry — *Core: server, network, tools*
 
 ## 2026-12-15
 
