@@ -27,11 +27,11 @@ Overall: **67%** (+0% today).
 
 ## Latest news
 
+- **2026-12-23** — [GTA 6 multiplayer patch notes: Deathmatch mode and player ping](news/2026-12-23-patch-2026-12-23.md)
 - **2026-12-22** — [GTA 6 multiplayer patch notes: car locks and a fully open map](news/2026-12-22-patch-2026-12-22.md)
 - **2026-12-21** — [GTA 6 multiplayer: drifting, collisions and riding in the back of a truck](news/2026-12-21-drift-sync.md)
 - **2026-12-21** — [GTA 6 multiplayer: 20 updates per second and a menu in six languages](news/2026-12-21.md)
 - **2026-12-21** — [Ooooh, let’s go!](news/2026-12-21-opus-5-6.md)
-- **2026-12-20** — [GTA 6 multiplayer: freeroam in the six.mp pre-alpha](news/2026-12-20.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
