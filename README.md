@@ -37,9 +37,9 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- No ambient population: people, traffic, planes, boats
 - Weapon reload synchronization
 - Server-wide chat
-- No ambient population: people, traffic, planes, boats
 - Game functions for server scripts
 - Police and wanted level off
 - Faster game entry
