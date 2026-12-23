@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-23
 
+- Base mode: spawn, character select, respawn — *First gameplay features*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Weapon reload synchronization — *Player sync*
 

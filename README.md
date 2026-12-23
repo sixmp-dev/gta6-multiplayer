@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Base mode: spawn, character select, respawn
 - No ambient population: people, traffic, planes, boats
 - Weapon reload synchronization
 - Server-wide chat
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Server scripts running in the player's game
 - Server performance optimization
 - Shooting: weapons, aiming, firing, damage, death
-- Game profile data integrity
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
