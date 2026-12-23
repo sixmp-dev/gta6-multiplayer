@@ -37,8 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Base mode: spawn, character select, respawn
 - No ambient population: people, traffic, planes, boats
+- Base mode: spawn, character select, respawn
 - Weapon reload synchronization
 - Server-wide chat
 - Game functions for server scripts
