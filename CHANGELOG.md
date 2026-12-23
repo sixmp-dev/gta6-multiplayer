@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-23
+
+- Weapon reload synchronization — *Player sync*
+
 ## 2026-12-22
 
 - Server-wide chat — *Interface and communication*
@@ -31,7 +35,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-18
 
-- Weapon reload synchronization — *Player sync*
 - Player jump synchronization — *Player sync*
 - Vehicle synchronization — *Player sync*
 
