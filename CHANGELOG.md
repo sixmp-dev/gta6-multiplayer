@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-24
+
+- Multiplayer screen: nicknames, player list, clutter removed — *Interface and communication*
+
 ## 2026-12-23
 
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*

@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Multiplayer screen: nicknames, player list, clutter removed
 - No ambient population: people, traffic, planes, boats
 - Base mode: spawn, character select, respawn
 - Weapon reload synchronization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Faster game entry
 - Server scripts running in the player's game
 - Server performance optimization
-- Shooting: weapons, aiming, firing, damage, death
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
