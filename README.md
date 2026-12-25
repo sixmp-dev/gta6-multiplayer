@@ -1,6 +1,6 @@
-# SixMP (six.mp) — GTA 6 Multiplayer
+# six.mp — GTA 6 Multiplayer by Team SIX
 
-**SixMP** (six.mp) is an unofficial multiplayer and roleplay platform for **GTA VI** (GTA 6): one shared city,
+**six.mp** is an unofficial multiplayer and roleplay platform for **GTA VI** (GTA 6): one shared city,
 dedicated servers, your own game modes. This repository is the public home for patch notes, the roadmap
 and the devlog. Source code is not published here.
 
