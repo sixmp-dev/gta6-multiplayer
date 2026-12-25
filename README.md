@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Shots don't drop on poor network
 - Multiplayer screen: nicknames, player list, clutter removed
 - No ambient population: people, traffic, planes, boats
 - Base mode: spawn, character select, respawn
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Police and wanted level off
 - Faster game entry
 - Server scripts running in the player's game
-- Server performance optimization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
