@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-25
 
+- Cover system synchronization — *Player sync*
 - Shots don't drop on poor network — *Player sync*
 
 ## 2026-12-24
@@ -58,7 +59,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-15
 
-- Cover system synchronization — *Player sync*
 - Network transport stability — *Core: server, network, tools*
 - Movement direction and pace accuracy — *Player sync*
 - Server stability under load — *Player sync*

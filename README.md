@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Cover system synchronization
 - Shots don't drop on poor network
 - Multiplayer screen: nicknames, player list, clutter removed
 - No ambient population: people, traffic, planes, boats
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Game functions for server scripts
 - Police and wanted level off
 - Faster game entry
-- Server scripts running in the player's game
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
