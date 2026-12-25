@@ -27,11 +27,11 @@ Overall: **68%** (+1% today).
 
 ## Latest news
 
+- **2026-12-25** — [GTA 6 multiplayer patch notes: run-over damage and matching car colors for everyone](news/2026-12-25-patch-2026-12-25.md)
 - **2026-12-24** — [GTA 6 multiplayer patch notes: rejoin where you left and new car commands](news/2026-12-24-patch-2026-12-24.md)
 - **2026-12-23** — [GTA 6 multiplayer patch notes: Deathmatch mode and player ping](news/2026-12-23-patch-2026-12-23.md)
 - **2026-12-22** — [GTA 6 multiplayer patch notes: car locks and a fully open map](news/2026-12-22-patch-2026-12-22.md)
 - **2026-12-21** — [GTA 6 multiplayer: drifting, collisions and riding in the back of a truck](news/2026-12-21-drift-sync.md)
-- **2026-12-21** — [GTA 6 multiplayer: 20 updates per second and a menu in six languages](news/2026-12-21.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
