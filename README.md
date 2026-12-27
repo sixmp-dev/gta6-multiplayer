@@ -27,7 +27,7 @@ Overall: **68%** (+0% today).
 
 ## Latest news
 
-- **2026-12-27** — [Found cut scenes and a secret ending in the game](news/2026-12-27-cut-scenes.md)
+- **2026-12-27** — [Cut scenes and a secret ending found in GTA 6](news/2026-12-27-cut-scenes.md)
 - **2026-12-26** — [GTA 6 multiplayer patch notes: car tuning and repairs](news/2026-12-26-patch-2026-12-26.md)
 - **2026-12-25** — [GTA 6 multiplayer patch notes: run-over damage and matching car colors for everyone](news/2026-12-25-patch-2026-12-25.md)
 - **2026-12-24** — [GTA 6 multiplayer patch notes: rejoin where you left and new car commands](news/2026-12-24-patch-2026-12-24.md)
