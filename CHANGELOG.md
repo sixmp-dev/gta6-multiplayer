@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-28
 
+- Interface visual polish — *Tools for server creators*
 - Multiplayer mode stability — *Core: server, network, tools*
 
 ## 2026-12-25

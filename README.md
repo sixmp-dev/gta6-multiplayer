@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Interface visual polish
 - Multiplayer mode stability
 - Cover system synchronization
 - Shots don't drop on poor network
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Weapon reload synchronization
 - Server-wide chat
 - Game functions for server scripts
-- Police and wanted level off
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
