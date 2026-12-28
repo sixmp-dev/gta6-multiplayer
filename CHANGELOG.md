@@ -28,7 +28,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Police and wanted level off — *Stripping story and single-player from the game*
 - Faster game entry — *Core: server, network, tools*
 - Server scripts running in the player's game — *Tools for server creators*
-- Server performance optimization — *Player sync*
 - Shooting: weapons, aiming, firing, damage, death — *Player sync*
 
 ## 2026-12-21
@@ -95,7 +94,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Server environment stability — *Tools for server creators*
 - Respawn mechanics stability — *Stripping story and single-player from the game*
 - Reconnect button after kick or refusal — *Launcher and website*
-- Server stability under high load — *Core: server, network, tools*
 - Looks and clothing — *Player sync*
 
 ## 2026-12-11
@@ -112,7 +110,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Smoother game server performance — *Tools for server creators*
 - Player HUD in place: crosshair, weapon wheel, ammo, minimap — *Stripping story and single-player from the game*
 - Server stability during mass player exits — *Core: server, network, tools*
-- Server stability under high load — *Core: server, network, tools*
 - Smoother game launch experience — *Stripping story and single-player from the game*
 - Interface windows over the game — *Interface and communication*
 
