@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Custom interfaces for servers
 - Interface visual polish
 - Multiplayer mode stability
 - Cover system synchronization
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Base mode: spawn, character select, respawn
 - Weapon reload synchronization
 - Server-wide chat
-- Game functions for server scripts
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
