@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Multiplayer mode stability
 - Cover system synchronization
 - Shots don't drop on poor network
 - Multiplayer screen: nicknames, player list, clutter removed
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Server-wide chat
 - Game functions for server scripts
 - Police and wanted level off
-- Faster game entry
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-28
+
+- Multiplayer mode stability — *Core: server, network, tools*
+
 ## 2026-12-25
 
 - Cover system synchronization — *Player sync*
@@ -110,7 +114,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Server stability during mass player exits — *Core: server, network, tools*
 - Server stability under high load — *Core: server, network, tools*
 - Smoother game launch experience — *Stripping story and single-player from the game*
-- Multiplayer mode stability — *Core: server, network, tools*
 - Interface windows over the game — *Interface and communication*
 
 ## 2026-12-10
