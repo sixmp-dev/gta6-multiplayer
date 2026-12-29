@@ -37,10 +37,10 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Animation dictionary loading and unloading
 - Gamemode defines finish line height
-- Marker type 5: pink checkered finish line
 - Checkpoint wall rotation by direction
+- Animation dictionary loading and unloading
+- Marker type 5: pink checkered finish line
 - Custom interfaces for servers
 - Proximity text and voice chat (15 m)
 - F1 menu items (medkit, ammo, pistol): place and pick up
