@@ -41,12 +41,12 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Checkpoint wall rotation by direction
 - Animation dictionary loading and unloading
 - Marker type 5: pink checkered finish line
-- Custom interfaces for servers
-- Proximity text and voice chat (15 m)
-- F1 menu items (medkit, ammo, pistol): place and pick up
 - Object placement on slopes and tunnel surfaces
-- Ground circle marker visibility
-- Marker and checkpoint colors in game mode
+- F1 menu items (medkit, ammo, pistol): place and pick up
+- Custom interfaces for servers
+- Server load: damage in a big crowd
+- Server load: mass shooting
+- Server stress test: 3,000 bots instead of players for half an hour
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

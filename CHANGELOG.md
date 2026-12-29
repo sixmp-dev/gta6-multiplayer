@@ -8,17 +8,22 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Checkpoint wall rotation by direction — *Tools for server creators*
 - Animation dictionary loading and unloading — *Tools for server creators*
 - Marker type 5: pink checkered finish line — *Tools for server creators*
+- Object placement on slopes and tunnel surfaces — *Tools for server creators*
+- F1 menu items (medkit, ammo, pistol): place and pick up — *Tools for server creators*
 - Custom interfaces for servers — *Interface and communication*
+- Server load: damage in a big crowd — *Core: server, network, tools*
+- Server load: mass shooting — *Core: server, network, tools*
+- Server stress test: 3,000 bots instead of players for half an hour — *Core: server, network, tools*
+- Multiplayer mode stability — *Core: server, network, tools*
+- Gamemode commands work in dense crowds — *Core: server, network, tools*
+- A server for 3,000 players — *Core: server, network, tools*
 - Proximity text and voice chat (15 m) — *Interface and communication*
 
 ## 2026-12-28
 
-- F1 menu items (medkit, ammo, pistol): place and pick up — *Tools for server creators*
-- Object placement on slopes and tunnel surfaces — *Tools for server creators*
 - Ground circle marker visibility — *Tools for server creators*
 - Marker and checkpoint colors in game mode — *Tools for server creators*
 - Interface visual polish — *Tools for server creators*
-- Multiplayer mode stability — *Core: server, network, tools*
 
 ## 2026-12-26
 
@@ -126,7 +131,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Entity properties for gamemodes: attach, visibility, invulnerability, freeze — *Tools for server creators*
 - White flash on entry: prevent white frame at end of initial world load — *Stripping story and single-player from the game*
 - Game progress protection — *Stripping story and single-player from the game*
-- Gamemode commands work in dense crowds — *Core: server, network, tools*
 - Server scripts without frame stutters — *Tools for server creators*
 - Player HUD in place: crosshair, weapon wheel, ammo, minimap — *Stripping story and single-player from the game*
 - Server stability during mass player exits — *Core: server, network, tools*
@@ -140,7 +144,4 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Single-player mechanics off: abilities, slow motion — *Stripping story and single-player from the game*
 - Game phone and its apps removed — *Stripping story and single-player from the game*
 - Network connection reliability — *Core: server, network, tools*
-- Server load: mass shooting — *Core: server, network, tools*
 - Review: what to remove from single-player and what to keep — *Stripping story and single-player from the game*
-- Server stress test: 3,000 bots instead of players for half an hour — *Core: server, network, tools*
-- Server load: damage in a big crowd — *Core: server, network, tools*
