@@ -21,7 +21,7 @@ Overall: **72%** (+2% today).
 | 1 | Stripping story and single-player from the game | `█████████░` 93% |
 | 2 | Player sync | `██████░░░░` 65% |
 | 3 | Tools for server creators | `████████░░` 78% |
-| 4 | Interface and communication | `██████░░░░` 64% |
+| 4 | Interface and communication | `██████░░░░` 65% |
 | 5 | First gameplay features | `███████░░░` 68% |
 | 6 | Launcher and website | `██████░░░░` 58% |
 
@@ -37,8 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Timing of shots, strikes, jumps, vehicle entry
 - Proximity text and voice chat (15 m)
+- Timing of shots, strikes, jumps, vehicle entry
 - World state cleanup on disconnect
 - Gamemode defines finish line height
 - Checkpoint wall rotation by direction

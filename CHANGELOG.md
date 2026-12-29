@@ -4,8 +4,8 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-29
 
-- Timing of shots, strikes, jumps, vehicle entry — *Player sync*
 - Proximity text and voice chat (15 m) — *Interface and communication*
+- Timing of shots, strikes, jumps, vehicle entry — *Player sync*
 - World state cleanup on disconnect — *Core: server, network, tools*
 - Gamemode defines finish line height — *Tools for server creators*
 - Checkpoint wall rotation by direction — *Tools for server creators*
