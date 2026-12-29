@@ -37,8 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Proximity text and voice chat (15 m)
 - Custom interfaces for servers
+- Proximity text and voice chat (15 m)
 - Interface visual polish
 - Multiplayer mode stability
 - Cover system synchronization
