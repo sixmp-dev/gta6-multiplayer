@@ -37,16 +37,16 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Gamemode defines finish line height
+- Marker type 5: pink checkered finish line
+- Checkpoint wall rotation by direction
 - Custom interfaces for servers
 - Proximity text and voice chat (15 m)
+- F1 menu items (medkit, ammo, pistol): place and pick up
+- Object placement on slopes and tunnel surfaces
+- Ground circle marker visibility
+- Marker and checkpoint colors in game mode
 - Interface visual polish
-- Multiplayer mode stability
-- Cover system synchronization
-- Shots don't drop on poor network
-- Multiplayer screen: nicknames, player list, clutter removed
-- No ambient population: people, traffic, planes, boats
-- Base mode: spawn, character select, respawn
-- Weapon reload synchronization
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 

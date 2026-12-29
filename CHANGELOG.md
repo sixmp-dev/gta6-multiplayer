@@ -4,17 +4,28 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-29
 
+- Gamemode defines finish line height — *Tools for server creators*
+- Marker type 5: pink checkered finish line — *Tools for server creators*
+- Checkpoint wall rotation by direction — *Tools for server creators*
 - Custom interfaces for servers — *Interface and communication*
 - Proximity text and voice chat (15 m) — *Interface and communication*
 
 ## 2026-12-28
 
+- F1 menu items (medkit, ammo, pistol): place and pick up — *Tools for server creators*
+- Object placement on slopes and tunnel surfaces — *Tools for server creators*
+- Ground circle marker visibility — *Tools for server creators*
+- Marker and checkpoint colors in game mode — *Tools for server creators*
 - Interface visual polish — *Tools for server creators*
 - Multiplayer mode stability — *Core: server, network, tools*
 
+## 2026-12-26
+
+- Unified default keyboard and mouse layout — *Launcher and website*
+
 ## 2026-12-25
 
-- Cover system synchronization — *Player sync*
+- Other players take cover — *Player sync*
 - Shots don't drop on poor network — *Player sync*
 
 ## 2026-12-24
@@ -23,6 +34,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-23
 
+- Other players replicate your actions like in GTA Online — *Player sync*
 - No ambient population: people, traffic, planes, boats — *Stripping story and single-player from the game*
 - Base mode: spawn, character select, respawn — *First gameplay features*
 - Weapon reload synchronization — *Player sync*
@@ -38,6 +50,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-21
 
+- F1 menu in launcher languages: English, German, Spanish, Portuguese (BR), Ukrainian — *First gameplay features*
 - Game profile data integrity — *Stripping story and single-player from the game*
 - Player sees reason for rejection, ban, or kick — *Launcher and website*
 - Weapon and item wheel: only what's needed — *Stripping story and single-player from the game*
@@ -47,7 +60,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 - Login service online — *Launcher and website*
 - Server online status and available slots visible externally — *Launcher and website*
-- Character gestures and animations — *Player sync*
+- Other players: gestures and sitting animations — *Player sync*
 - Planes and helicopters — *Player sync*
 - Improved game character behaviour — *Player sync*
 - Player appearance and marker customization — *Tools for server creators*
@@ -64,7 +77,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 ## 2026-12-16
 
 - Match start without unnecessary delays — *Core: server, network, tools*
-- Network interaction reliability — *Tools for server creators*
+- Fast server messages to nearby players — *Tools for server creators*
 
 ## 2026-12-15
 
@@ -72,10 +85,10 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Movement direction and pace accuracy — *Player sync*
 - Server stability under load — *Player sync*
 - Game world synchronization — *Player sync*
-- Player state on server join — *Player sync*
-- Parkour and climbing synchronization — *Player sync*
+- Server manages player ammo — *Player sync*
+- Other players climb, vault, and climb ladders — *Player sync*
 - Game stability in crowded scenes — *Player sync*
-- Crouching and lateral movement — *Player sync*
+- Other players: crouch and sidestep — *Player sync*
 
 ## 2026-12-14
 
@@ -88,7 +101,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 ## 2026-12-13
 
 - Doors and interiors — *Player sync*
-- Hit display improvements — *Player sync*
+- Hit marker when server registers shot — *Player sync*
 - Connection stability on game entry — *Core: server, network, tools*
 
 ## 2026-12-12
@@ -113,7 +126,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - White flash on entry: prevent white frame at end of initial world load — *Stripping story and single-player from the game*
 - Game progress protection — *Stripping story and single-player from the game*
 - Gamemode commands work in dense crowds — *Core: server, network, tools*
-- Smoother game server performance — *Tools for server creators*
+- Server scripts without frame stutters — *Tools for server creators*
 - Player HUD in place: crosshair, weapon wheel, ammo, minimap — *Stripping story and single-player from the game*
 - Server stability during mass player exits — *Core: server, network, tools*
 - Smoother game launch experience — *Stripping story and single-player from the game*
@@ -121,7 +134,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-10
 
-- Smoother gameplay with server scripts — *Tools for server creators*
+- Server scripts don't cause frame drops — *Tools for server creators*
 - Players, vehicles and objects in server scripts — *Tools for server creators*
 - Single-player mechanics off: abilities, slow motion — *Stripping story and single-player from the game*
 - Game phone and its apps removed — *Stripping story and single-player from the game*
