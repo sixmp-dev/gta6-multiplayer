@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-29
 
+- Proximity text and voice chat (15 m) — *Interface and communication*
 - World state cleanup on disconnect — *Core: server, network, tools*
 - Gamemode defines finish line height — *Tools for server creators*
 - Checkpoint wall rotation by direction — *Tools for server creators*
@@ -18,7 +19,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Multiplayer mode stability — *Core: server, network, tools*
 - Gamemode commands work in dense crowds — *Core: server, network, tools*
 - A server for 3,000 players — *Core: server, network, tools*
-- Proximity text and voice chat (15 m) — *Interface and communication*
 
 ## 2026-12-28
 

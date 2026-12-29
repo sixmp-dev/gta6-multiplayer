@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Proximity text and voice chat (15 m)
 - World state cleanup on disconnect
 - Gamemode defines finish line height
 - Checkpoint wall rotation by direction
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - F1 menu items (medkit, ammo, pistol): place and pick up
 - Custom interfaces for servers
 - Server load: damage in a big crowd
-- Server load: mass shooting
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
