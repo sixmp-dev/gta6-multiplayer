@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- World state cleanup on disconnect
 - Gamemode defines finish line height
 - Checkpoint wall rotation by direction
 - Animation dictionary loading and unloading
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Custom interfaces for servers
 - Server load: damage in a big crowd
 - Server load: mass shooting
-- Server stress test: 3,000 bots instead of players for half an hour
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
