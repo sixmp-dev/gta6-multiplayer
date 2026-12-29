@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Timing of shots, strikes, jumps, vehicle entry
 - Proximity text and voice chat (15 m)
 - World state cleanup on disconnect
 - Gamemode defines finish line height
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Object placement on slopes and tunnel surfaces
 - F1 menu items (medkit, ammo, pistol): place and pick up
 - Custom interfaces for servers
-- Server load: damage in a big crowd
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
