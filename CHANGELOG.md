@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-29
 
+- Chat pages in multiplayer ui — *Interface and communication*
 - Proximity text and voice chat (15 m) — *Interface and communication*
 - Timing of shots, strikes, jumps, vehicle entry — *Player sync*
 - World state cleanup on disconnect — *Core: server, network, tools*
