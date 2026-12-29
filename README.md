@@ -20,7 +20,7 @@ Overall: **73%** (+3% today).
 | 0 | Core: server, network, tools | `████████░░` 84% |
 | 1 | Stripping story and single-player from the game | `█████████░` 93% |
 | 2 | Player sync | `██████░░░░` 65% |
-| 3 | Tools for server creators | `████████░░` 78% |
+| 3 | Tools for server creators | `████████░░` 79% |
 | 4 | Interface and communication | `███████░░░` 69% |
 | 5 | First gameplay features | `███████░░░` 68% |
 | 6 | Launcher and website | `██████░░░░` 58% |
@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Checkpoint wall follows terrain: edges don't float or sink
 - Chat pages in multiplayer ui
 - Proximity text and voice chat (15 m)
 - Timing of shots, strikes, jumps, vehicle entry
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Animation dictionary loading and unloading
 - Marker type 5: pink checkered finish line
 - Object placement on slopes and tunnel surfaces
-- F1 menu items (medkit, ammo, pistol): place and pick up
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
