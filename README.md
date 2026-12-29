@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Animation dictionary loading and unloading
 - Gamemode defines finish line height
 - Marker type 5: pink checkered finish line
 - Checkpoint wall rotation by direction
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Object placement on slopes and tunnel surfaces
 - Ground circle marker visibility
 - Marker and checkpoint colors in game mode
-- Interface visual polish
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
