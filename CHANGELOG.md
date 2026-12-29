@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-29
+
+- Proximity text and voice chat (15 m) — *Interface and communication*
+
 ## 2026-12-28
 
 - Custom interfaces for servers — *Interface and communication*

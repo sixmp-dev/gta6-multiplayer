@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Proximity text and voice chat (15 m)
 - Custom interfaces for servers
 - Interface visual polish
 - Multiplayer mode stability
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - No ambient population: people, traffic, planes, boats
 - Base mode: spawn, character select, respawn
 - Weapon reload synchronization
-- Server-wide chat
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
