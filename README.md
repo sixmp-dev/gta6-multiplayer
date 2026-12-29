@@ -27,11 +27,11 @@ Overall: **72%** (+2% today).
 
 ## Latest news
 
+- **2026-12-29** — [GTA 6 multiplayer patch notes: parachutes and voice settings](news/2026-12-29-patch-2026-12-29.md)
 - **2026-12-28** — [GTA 6 multiplayer patch notes: pickups on the map and shared ammo](news/2026-12-28-patch-2026-12-28.md)
 - **2026-12-27** — [GTA 6 multiplayer patch notes: cover moves and rolled-down car windows](news/2026-12-27-patch-2026-12-27.md)
 - **2026-12-27** — [Near-perfect drifting](news/2026-12-27-near-perfect-drift.md)
 - **2026-12-27** — [Cut scenes and a secret ending found in GTA 6](news/2026-12-27-cut-scenes.md)
-- **2026-12-26** — [GTA 6 multiplayer patch notes: car tuning and repairs](news/2026-12-26-patch-2026-12-26.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
