@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-30
 
+- Weapon attachments for shooter and observers — *Tools for server creators*
 - Checkpoint wall follows terrain: edges don't float or sink — *Tools for server creators*
 - Gamemode defines finish line height — *Tools for server creators*
 

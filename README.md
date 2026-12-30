@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Weapon attachments for shooter and observers
 - Checkpoint wall follows terrain: edges don't float or sink
 - Gamemode defines finish line height
 - Chat pages in multiplayer ui
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Checkpoint wall rotation by direction
 - Animation dictionary loading and unloading
 - Marker type 5: pink checkered finish line
-- Object placement on slopes and tunnel surfaces
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
