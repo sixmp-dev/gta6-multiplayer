@@ -4,13 +4,13 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-30
 
+- Chat pages in multiplayer ui — *Interface and communication*
 - Weapon attachments for shooter and observers — *Tools for server creators*
 - Checkpoint wall follows terrain: edges don't float or sink — *Tools for server creators*
 - Gamemode defines finish line height — *Tools for server creators*
 
 ## 2026-12-29
 
-- Chat pages in multiplayer ui — *Interface and communication*
 - Proximity text and voice chat (15 m) — *Interface and communication*
 - Timing of shots, strikes, jumps, vehicle entry — *Player sync*
 - World state cleanup on disconnect — *Core: server, network, tools*
