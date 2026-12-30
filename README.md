@@ -37,12 +37,12 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Gamemode defines finish line height
 - Checkpoint wall follows terrain: edges don't float or sink
 - Chat pages in multiplayer ui
 - Proximity text and voice chat (15 m)
 - Timing of shots, strikes, jumps, vehicle entry
 - World state cleanup on disconnect
-- Gamemode defines finish line height
 - Checkpoint wall rotation by direction
 - Animation dictionary loading and unloading
 - Marker type 5: pink checkered finish line

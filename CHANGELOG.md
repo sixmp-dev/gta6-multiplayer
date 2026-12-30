@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-30
+
+- Gamemode defines finish line height — *Tools for server creators*
+
 ## 2026-12-29
 
 - Checkpoint wall follows terrain: edges don't float or sink — *Tools for server creators*
@@ -9,7 +13,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Proximity text and voice chat (15 m) — *Interface and communication*
 - Timing of shots, strikes, jumps, vehicle entry — *Player sync*
 - World state cleanup on disconnect — *Core: server, network, tools*
-- Gamemode defines finish line height — *Tools for server creators*
 - Checkpoint wall rotation by direction — *Tools for server creators*
 - Animation dictionary loading and unloading — *Tools for server creators*
 - Marker type 5: pink checkered finish line — *Tools for server creators*
