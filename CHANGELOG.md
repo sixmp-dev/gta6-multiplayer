@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-31
 
+- Game stability with a wide vehicle variety — *Tools for server creators*
 - Chat pages in multiplayer ui — *Interface and communication*
 - Smoother gameplay on players' computers — *Core: server, network, tools*
 

@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Game stability with a wide vehicle variety
 - Chat pages in multiplayer ui
 - Smoother gameplay on players' computers
 - Weapon attachments for shooter and observers
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Timing of shots, strikes, jumps, vehicle entry
 - World state cleanup on disconnect
 - Checkpoint wall rotation by direction
-- Animation dictionary loading and unloading
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
