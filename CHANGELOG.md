@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-31
 
+- Transport buffer and connection side — *Core: server, network, tools*
 - Test server connection settings — *Core: server, network, tools*
 - Custom chat key and player typing indicator — *Interface and communication*
 - Game stability with a wide vehicle variety — *Tools for server creators*

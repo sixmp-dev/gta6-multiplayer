@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Transport buffer and connection side
 - Test server connection settings
 - Custom chat key and player typing indicator
 - Game stability with a wide vehicle variety
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Checkpoint wall follows terrain: edges don't float or sink
 - Gamemode defines finish line height
 - Proximity text and voice chat (15 m)
-- Timing of shots, strikes, jumps, vehicle entry
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
