@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-31
 
+- Test server connection settings — *Core: server, network, tools*
 - Custom chat key and player typing indicator — *Interface and communication*
 - Game stability with a wide vehicle variety — *Tools for server creators*
 - Chat pages in multiplayer ui — *Interface and communication*
@@ -129,7 +130,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 - Client stability on crashes — *Core: server, network, tools*
 - Reducing build disk usage — *Core: server, network, tools*
 - Joining a server without single-player weapons — *Stripping story and single-player from the game*
-- Test server connection settings — *Core: server, network, tools*
 - Server environment stability — *Tools for server creators*
 - Respawn mechanics stability — *Stripping story and single-player from the game*
 - Reconnect button after kick or refusal — *Launcher and website*

@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Test server connection settings
 - Custom chat key and player typing indicator
 - Game stability with a wide vehicle variety
 - Chat pages in multiplayer ui
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Gamemode defines finish line height
 - Proximity text and voice chat (15 m)
 - Timing of shots, strikes, jumps, vehicle entry
-- World state cleanup on disconnect
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
