@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2026-12-31
+
+- Smoother gameplay on players' computers — *Core: server, network, tools*
+
 ## 2026-12-30
 
 - Chat pages in multiplayer ui — *Interface and communication*

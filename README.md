@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Smoother gameplay on players' computers
 - Chat pages in multiplayer ui
 - Weapon attachments for shooter and observers
 - Checkpoint wall follows terrain: edges don't float or sink
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - World state cleanup on disconnect
 - Checkpoint wall rotation by direction
 - Animation dictionary loading and unloading
-- Marker type 5: pink checkered finish line
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
