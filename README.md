@@ -37,8 +37,8 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
-- Smoother gameplay on players' computers
 - Chat pages in multiplayer ui
+- Smoother gameplay on players' computers
 - Weapon attachments for shooter and observers
 - Checkpoint wall follows terrain: edges don't float or sink
 - Gamemode defines finish line height
