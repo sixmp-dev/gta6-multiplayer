@@ -21,7 +21,7 @@ Overall: **73%** (+0% today).
 | 1 | Stripping story and single-player from the game | `█████████░` 93% |
 | 2 | Player sync | `██████░░░░` 65% |
 | 3 | Tools for server creators | `████████░░` 79% |
-| 4 | Interface and communication | `███████░░░` 72% |
+| 4 | Interface and communication | `███████░░░` 74% |
 | 5 | First gameplay features | `███████░░░` 68% |
 | 6 | Launcher and website | `██████░░░░` 58% |
 
