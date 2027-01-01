@@ -4,6 +4,7 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2027-01-01
 
+- Accurate body hit zone recognition — *Tools for server creators*
 - Match start without unnecessary delays — *Core: server, network, tools*
 
 ## 2026-12-31

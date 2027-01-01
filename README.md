@@ -37,6 +37,7 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
 ## Latest changes
 
+- Accurate body hit zone recognition
 - Match start without unnecessary delays
 - Transport buffer and connection side
 - Test server connection settings
@@ -46,7 +47,6 @@ All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 - Smoother gameplay on players' computers
 - Weapon attachments for shooter and observers
 - Checkpoint wall follows terrain: edges don't float or sink
-- Gamemode defines finish line height
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 
