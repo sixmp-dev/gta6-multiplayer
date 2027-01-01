@@ -2,6 +2,10 @@
 
 Finished tasks from the six.mp development roadmap, newest first. Live version with hourly activity: https://six.mp/changes
 
+## 2027-01-01
+
+- Match start without unnecessary delays — *Core: server, network, tools*
+
 ## 2026-12-31
 
 - Transport buffer and connection side — *Core: server, network, tools*
@@ -98,7 +102,6 @@ Finished tasks from the six.mp development roadmap, newest first. Live version w
 
 ## 2026-12-16
 
-- Match start without unnecessary delays — *Core: server, network, tools*
 - Fast server messages to nearby players — *Tools for server creators*
 
 ## 2026-12-15
