@@ -27,11 +27,11 @@ Overall: **73%** (+0% today).
 
 ## Latest news
 
+- **2027-01-01** — [GTA 6 multiplayer patch notes: car tuning and other players’ boats](news/2027-01-01-patch-2027-01-01.md)
 - **2026-12-31** — [GTA 6 multiplayer patch notes: chat typing indicator and burnt-out cars](news/2026-12-31-patch-2026-12-31.md)
 - **2026-12-30** — [GTA 6 multiplayer patch notes: carjacking and range-based damage](news/2026-12-30-patch-2026-12-30.md)
 - **2026-12-29** — [GTA 6 multiplayer patch notes: parachutes and voice settings](news/2026-12-29-patch-2026-12-29.md)
 - **2026-12-28** — [GTA 6 multiplayer patch notes: pickups on the map and shared ammo](news/2026-12-28-patch-2026-12-28.md)
-- **2026-12-27** — [GTA 6 multiplayer patch notes: cover moves and rolled-down car windows](news/2026-12-27-patch-2026-12-27.md)
 
 All posts: [news/](news/) · Русская версия: [news/ru/](news/ru/)
 
